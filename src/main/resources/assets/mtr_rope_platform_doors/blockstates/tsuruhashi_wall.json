@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,stickers=true": {
+      "model": "mtr_rope_platform_doors:block/tsuruhashi_case_0",
+      "y": 0
+    },
+    "facing=north,stickers=false": {
+      "model": "mtr_rope_platform_doors:block/tsuruhashi_case_plain",
+      "y": 0
+    },
+    "facing=east,stickers=true": {
+      "model": "mtr_rope_platform_doors:block/tsuruhashi_case_0",
+      "y": 90
+    },
+    "facing=east,stickers=false": {
+      "model": "mtr_rope_platform_doors:block/tsuruhashi_case_plain",
+      "y": 90
+    },
+    "facing=south,stickers=true": {
+      "model": "mtr_rope_platform_doors:block/tsuruhashi_case_0",
+      "y": 180
+    },
+    "facing=south,stickers=false": {
+      "model": "mtr_rope_platform_doors:block/tsuruhashi_case_plain",
+      "y": 180
+    },
+    "facing=west,stickers=true": {
+      "model": "mtr_rope_platform_doors:block/tsuruhashi_case_0",
+      "y": 270
+    },
+    "facing=west,stickers=false": {
+      "model": "mtr_rope_platform_doors:block/tsuruhashi_case_plain",
+      "y": 270
+    }
+  }
+}

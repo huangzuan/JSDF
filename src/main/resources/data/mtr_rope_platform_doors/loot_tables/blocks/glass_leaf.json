@@ -1,0 +1,94 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:tsuruhashi_door",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_leaf",
+                  "properties": {
+                    "layout": "double"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:tsuruhashi_door_left_1",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_leaf",
+                  "properties": {
+                    "layout": "left_1"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:tsuruhashi_door_right_1",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_leaf",
+                  "properties": {
+                    "layout": "right_1"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:tsuruhashi_door_left_2",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_leaf",
+                  "properties": {
+                    "layout": "left_2"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:tsuruhashi_door_right_2",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_leaf",
+                  "properties": {
+                    "layout": "right_2"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        },
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "mtr_rope_platform_doors:glass_leaf",
+          "properties": {
+            "tsuruhashi": "true",
+            "separate": "true",
+            "leaf_index": "0"
+          }
+        }
+      ]
+    }
+  ]
+}

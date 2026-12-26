@@ -1,0 +1,62 @@
+{
+  "fleet_run": {
+    "sounds": [
+      "kintetsu_audio:fleet/run"
+    ]
+  },
+  "fleet_loop": {
+    "sounds": [
+      "kintetsu_audio:fleet/loop"
+    ]
+  },
+  "fleet_rub": {
+    "sounds": [
+      "kintetsu_audio:fleet/rub"
+    ]
+  },
+  "fleet_motor0": {
+    "sounds": [
+      "kintetsu_audio:fleet/motor0"
+    ]
+  },
+  "fleet_motor1": {
+    "sounds": [
+      "kintetsu_audio:fleet/motor1"
+    ]
+  },
+  "fleet_motor2": {
+    "sounds": [
+      "kintetsu_audio:fleet/motor2"
+    ]
+  },
+  "fleet_motor3": {
+    "sounds": [
+      "kintetsu_audio:fleet/motor3"
+    ]
+  },
+  "fleet_joint": {
+    "sounds": [
+      "kintetsu_audio:fleet/joint"
+    ]
+  },
+  "fleet_release": {
+    "sounds": [
+      "kintetsu_audio:fleet/release"
+    ]
+  },
+  "fleet_brake": {
+    "sounds": [
+      "kintetsu_audio:fleet/brake"
+    ]
+  },
+  "fleet_open": {
+    "sounds": [
+      "kintetsu_audio:fleet/open"
+    ]
+  },
+  "fleet_close": {
+    "sounds": [
+      "kintetsu_audio:fleet/close"
+    ]
+  }
+}

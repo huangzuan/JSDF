@@ -1,0 +1,7 @@
+.gradle/
+.fabric/
+.deps/
+build/
+run/
+._*
+.DS_Store

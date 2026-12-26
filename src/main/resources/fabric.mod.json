@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "icon": "icon.png",
+  "id": "mtr_rope_platform_doors",
+  "version": "0.0.0alpha",
+  "name": "(JSDF) Japanese Station Decoration Facilities [Rope Platform Doors]",
+  "authors": [
+    "huangzuan"
+  ],
+  "contact": {
+    "homepage": "https://github.com/huangzuan/JSDF",
+    "sources": "https://github.com/huangzuan/JSDF",
+    "issues": "https://github.com/huangzuan/JSDF/issues"
+  },
+  "environment": "*",
+  "license": "MIT",
+  "entrypoints": {
+    "main": ["dev.ropeplatform.RopeDoors"],
+    "client": ["dev.ropeplatform.RopeClient"]
+  },
+  "mixins": ["rope-platform-doors.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "1.20.4",
+    "java": ">=17",
+    "mtr": "4.0.5"
+  }
+}

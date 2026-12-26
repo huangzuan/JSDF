@@ -1,0 +1,244 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:white_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "white",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:orange_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "orange",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:magenta_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "magenta",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:light_blue_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "light_blue",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:yellow_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "yellow",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:lime_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "lime",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:pink_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "pink",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:gray_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "gray",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:light_gray_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "light_gray",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:cyan_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "cyan",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:purple_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "purple",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "blue",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:brown_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "brown",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:green_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "green",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:red_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "red",
+                    "part": "0"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:black_glass_gate_3",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:glass_gate_3",
+                  "properties": {
+                    "accent": "black",
+                    "part": "0"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

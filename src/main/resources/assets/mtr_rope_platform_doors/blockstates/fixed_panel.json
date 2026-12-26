@@ -1,0 +1,200 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/fixed_panel",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/fixed_panel",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/fixed_panel",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/fixed_panel",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "left_end": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/panel_end_left",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "left_end": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/panel_end_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "left_end": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/panel_end_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "left_end": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/panel_end_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "right_end": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/panel_end_right",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "right_end": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/panel_end_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "right_end": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/panel_end_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "right_end": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/panel_end_right",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "left_trim": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/trim_left",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "left_trim": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/trim_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "left_trim": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/trim_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "left_trim": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/trim_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "right_trim": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/trim_right",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "right_trim": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/trim_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "right_trim": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/trim_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "right_trim": "true"
+      },
+      "apply": {
+        "model": "mtr_rope_platform_doors:block/trim_right",
+        "y": 270
+      }
+    }
+  ]
+}

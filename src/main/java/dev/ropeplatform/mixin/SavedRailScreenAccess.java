@@ -1,0 +1,12 @@
+package dev.ropeplatform.mixin;
+
+import org.mtr.core.data.SavedRailBase;
+import org.mtr.mod.screen.SavedRailScreenBase;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.gen.Accessor;
+
+@Mixin(value = SavedRailScreenBase.class, remap = false)
+public interface SavedRailScreenAccess {
+    @Accessor("savedRailBase")
+    SavedRailBase<?, ?> ropeDoors$getSavedRail();
+}

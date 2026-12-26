@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "rope_door_tests",
+  "version": "1",
+  "environment": "server",
+  "entrypoints": {"fabric-gametest": ["dev.ropeplatform.DoorGameTests"]},
+  "depends": {"mtr_rope_platform_doors": "*"}
+}

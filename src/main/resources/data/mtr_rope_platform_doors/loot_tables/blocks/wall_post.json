@@ -1,0 +1,228 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:white_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "white"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:orange_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "orange"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:magenta_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "magenta"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:light_blue_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "light_blue"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:yellow_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "yellow"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:lime_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "lime"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:pink_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "pink"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:gray_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "gray"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:light_gray_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "light_gray"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:cyan_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "cyan"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:purple_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "purple"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "blue"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:brown_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "brown"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:green_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "green"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:red_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "red"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:black_wall_post",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:wall_post",
+                  "properties": {
+                    "accent": "black"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

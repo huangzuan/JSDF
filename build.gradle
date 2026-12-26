@@ -1,0 +1,183 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version '1.15.5'
+}
+version = '0.0.0alpha'
+group = 'dev.ropeplatform'
+repositories {
+    maven { url = 'https://maven.fabricmc.net/' }
+    mavenCentral()
+}
+dependencies {
+    minecraft 'com.mojang:minecraft:1.20.4'
+    mappings 'net.fabricmc:yarn:1.20.4+build.3:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.20.1'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.97.3+1.20.4'
+    modImplementation files('.deps/mtr.jar')
+}
+
+jar.archiveClassifier = 'dev'
+def counter = layout.projectDirectory.file('build-number.txt').asFile
+def remapped = tasks.named('remapJar')
+remapped.configure {
+    archiveFileName = 'rope-platform-doors-staging.jar'
+    destinationDirectory = layout.buildDirectory.dir('staging')
+}
+def release = tasks.register('releaseJar') {
+    dependsOn remapped, tasks.named('check')
+    doLast {
+        def libs = layout.buildDirectory.dir('libs').get().asFile.toPath()
+        java.nio.file.Files.createDirectories(libs)
+        def lockFile = layout.projectDirectory.file('.gradle/release.lock').asFile.toPath()
+        java.nio.channels.FileChannel.open(lockFile, java.nio.file.StandardOpenOption.CREATE,
+                java.nio.file.StandardOpenOption.WRITE).withCloseable { channel ->
+            channel.lock().withCloseable {
+                def number = counter.text.trim()
+                if (!(number ==~ /[0-9]{6}/) || number == '999999') {
+                    throw new GradleException('Invalid or exhausted build number')
+                }
+                def destination = libs.resolve("JSDF_${project.version}_Build${number}.jar")
+                if (java.nio.file.Files.exists(destination)) {
+                    throw new GradleException("Build already exists: ${destination}")
+                }
+                def staged = java.nio.file.Files.createTempFile(libs, 'release-', '.tmp')
+                def next = java.nio.file.Files.createTempFile(counter.toPath().parent, '.build-number-', '.tmp')
+                try {
+                    java.nio.file.Files.copy(remapped.get().archiveFile.get().asFile.toPath(), staged,
+                            java.nio.file.StandardCopyOption.REPLACE_EXISTING)
+                    java.nio.file.Files.writeString(next,
+                            String.format(java.util.Locale.ROOT, '%06d%n', number.toInteger() + 1))
+                    java.nio.file.Files.move(staged, destination)
+                    try {
+                        java.nio.file.Files.move(next, counter.toPath(),
+                                java.nio.file.StandardCopyOption.REPLACE_EXISTING)
+                    } catch (IOException exception) {
+                        java.nio.file.Files.deleteIfExists(destination)
+                        throw exception
+                    }
+                } finally {
+                    java.nio.file.Files.deleteIfExists(staged)
+                    java.nio.file.Files.deleteIfExists(next)
+                }
+            }
+        }
+    }
+}
+tasks.named('build') { dependsOn release }
+
+sourceSets {
+    gameTest {
+        compileClasspath += main.output + main.compileClasspath
+        runtimeClasspath += main.output + main.runtimeClasspath
+    }
+}
+
+loom {
+    mods {
+        mtr_rope_platform_doors { sourceSet sourceSets.main }
+        rope_door_tests { sourceSet sourceSets.gameTest }
+    }
+    runs {
+        gameTest {
+            server()
+            name 'Rope Door Game Tests'
+            source sourceSets.gameTest
+            runDir 'run/gametest'
+            vmArg '-Dfabric-api.gametest'
+            vmArg '-Xmx2G'
+        }
+    }
+}
+
+tasks.withType(ProcessResources).configureEach { exclude '**/._*', '**/.DS_Store' }
+tasks.withType(Jar).configureEach { exclude '**/._*', '**/.DS_Store' }
+jar.destinationDirectory = layout.buildDirectory.dir('staging')
+def removeAppleDouble = { File directory ->
+    if (directory.isDirectory()) {
+        java.nio.file.Files.walk(directory.toPath()).withCloseable { paths ->
+            paths.filter { path ->
+                def name = path.fileName.toString()
+                name.startsWith('._') || name == '.DS_Store'
+            }.forEach { path -> java.nio.file.Files.deleteIfExists(path) }
+        }
+    }
+}
+def volumeMetadata = tasks.register('cleanVolumeMetadata') {
+    doLast { removeAppleDouble(layout.buildDirectory.get().asFile) }
+}
+tasks.withType(JavaCompile).configureEach { dependsOn volumeMetadata }
+tasks.withType(ProcessResources).configureEach { dependsOn volumeMetadata }
+tasks.named('clean') { dependsOn volumeMetadata }
+
+if (providers.gradleProperty('runtimeJava').isPresent()) {
+    tasks.withType(JavaExec).configureEach {
+        executable = providers.gradleProperty('runtimeJava').get()
+    }
+}
+tasks.withType(ProcessResources).configureEach {
+    doLast { removeAppleDouble(destinationDir) }
+}
+
+tasks.withType(JavaExec).configureEach {
+    doFirst { removeAppleDouble(layout.buildDirectory.dir('resources').get().asFile) }
+}
+
+// Standalone GameTest fixture for verifying the remapped release in a Fabric server.
+def gameTestJar = tasks.register('gameTestJar', Jar) {
+    from sourceSets.gameTest.output
+    archiveFileName = 'rope-door-tests-dev.jar'
+    destinationDirectory = layout.buildDirectory.dir('staging')
+}
+tasks.register('remapGameTestJar', net.fabricmc.loom.task.RemapJarTask) {
+    dependsOn gameTestJar
+    inputFile = gameTestJar.flatMap { it.archiveFile }
+    classpath.from(sourceSets.gameTest.compileClasspath)
+    archiveFileName = 'rope-door-tests.jar'
+    destinationDirectory = layout.buildDirectory.dir('staging')
+}
+
+// Train content ships only as an independently selectable resource pack.
+def groupTrainPresets = tasks.register('groupTrainPresets', Exec) {
+    commandLine 'python3', 'tools/group_train_presets.py'
+}
+def directionOverrides = layout.buildDirectory.dir('direction-sign-overrides')
+def migrateDirectionSigns = tasks.register('migrateDirectionSigns', Exec) {
+    dependsOn groupTrainPresets
+    commandLine 'python3', 'tools/migrate_direction_signs.py', directionOverrides.get().asFile
+}
+def trainPack = tasks.register('trainPack', Zip) {
+    dependsOn migrateDirectionSigns
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    from(directionOverrides) { include 'assets/**/properties/*.json', 'assets/**/models/*.bbmodel', 'assets/mtr/mtr_custom_resources.json'; exclude '**/._*' }
+    from('train-pack') {
+        include 'pack.mcmeta', 'assets/**'
+        exclude '**/._*', '**/.DS_Store'
+    }
+    archiveFileName = 'Kintetsu_Trains_MTR4.zip'
+    destinationDirectory = layout.buildDirectory.dir('resourcepacks')
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+release.configure { dependsOn trainPack }
+
+sourceSets {
+    uiTest {
+        compileClasspath += main.output + main.compileClasspath
+        runtimeClasspath += main.output + main.runtimeClasspath
+    }
+}
+def uiTestJar = tasks.register('uiTestJar', Jar) {
+    from sourceSets.uiTest.output
+    archiveFileName = 'rope-ui-probe-dev.jar'
+    destinationDirectory = layout.buildDirectory.dir('staging')
+}
+tasks.register('remapUiTestJar', net.fabricmc.loom.task.RemapJarTask) {
+    dependsOn uiTestJar
+    mustRunAfter remapped
+    inputFile = uiTestJar.flatMap { it.archiveFile }
+    classpath.from(sourceSets.uiTest.compileClasspath)
+    archiveFileName = 'rope-ui-probe.jar'
+    destinationDirectory = layout.buildDirectory.dir('staging')
+}
+tasks.withType(JavaCompile).configureEach {
+    options.release = 17
+}

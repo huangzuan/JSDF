@@ -1,0 +1,257 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:tsuruhashi_wall_plain",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "stickers": "false"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:white_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "white",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:orange_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "orange",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:magenta_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "magenta",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:light_blue_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "light_blue",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:yellow_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "yellow",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:lime_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "lime",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:pink_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "pink",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:gray_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "gray",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:light_gray_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "light_gray",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:cyan_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "cyan",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:purple_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "purple",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "blue",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:brown_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "brown",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:green_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "green",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:red_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "red",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "mtr_rope_platform_doors:black_tsuruhashi_wall",
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "mtr_rope_platform_doors:tsuruhashi_wall",
+                  "properties": {
+                    "accent": "black",
+                    "stickers": "true"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

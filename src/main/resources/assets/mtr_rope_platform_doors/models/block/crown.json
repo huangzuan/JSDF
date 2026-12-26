@@ -1,0 +1,15 @@
+{
+  "textures": {
+    "metal": "mtr_rope_platform_doors:block/metal",
+    "base": "mtr_rope_platform_doors:block/base",
+    "rail": "mtr_rope_platform_doors:block/rail",
+    "warning": "mtr_rope_platform_doors:block/warning",
+    "blue": "mtr_rope_platform_doors:block/blue",
+    "yellow": "mtr_rope_platform_doors:block/yellow",
+    "sensor": "mtr_rope_platform_doors:block/sensor",
+    "glass": "mtr_rope_platform_doors:block/glass",
+    "accent": "mtr_rope_platform_doors:block/accent",
+    "particle": "mtr_rope_platform_doors:block/metal"
+  },
+  "elements": []
+}

@@ -1,0 +1,7 @@
+resourcePacks:["vanilla","fabric","file/Kintetsu_Trains_MTR4.zip","file/JRW-207-1000_MTR4.zip","file/Hankyu_1000_Series_V1.0.zip"]
+incompatibleResourcePacks:["file/JRW-207-1000_MTR4.zip","file/Hankyu_1000_Series_V1.0.zip"]
+lang:zh_cn
+guiScale:2
+onboardAccessibility:false
+soundCategory_master:0.0
+fullscreen:false

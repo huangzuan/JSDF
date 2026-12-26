@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "rope_ui_probe",
+  "version": "1.0.0",
+  "name": "Train Library UI Test",
+  "environment": "client",
+  "entrypoints": {"client": ["dev.ropeplatform.TrainLibraryProbe"]},
+  "depends": {"mtr_rope_platform_doors": "*", "fabric-api": "*"}
+}

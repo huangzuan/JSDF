@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "facing=north,wall_side=0": {
+      "model": "mtr_rope_platform_doors:block/post",
+      "y": 0
+    },
+    "facing=north,wall_side=1": {
+      "model": "mtr_rope_platform_doors:block/post_1",
+      "y": 0
+    },
+    "facing=north,wall_side=2": {
+      "model": "mtr_rope_platform_doors:block/post_2",
+      "y": 0
+    },
+    "facing=east,wall_side=0": {
+      "model": "mtr_rope_platform_doors:block/post",
+      "y": 90
+    },
+    "facing=east,wall_side=1": {
+      "model": "mtr_rope_platform_doors:block/post_1",
+      "y": 90
+    },
+    "facing=east,wall_side=2": {
+      "model": "mtr_rope_platform_doors:block/post_2",
+      "y": 90
+    },
+    "facing=south,wall_side=0": {
+      "model": "mtr_rope_platform_doors:block/post",
+      "y": 180
+    },
+    "facing=south,wall_side=1": {
+      "model": "mtr_rope_platform_doors:block/post_1",
+      "y": 180
+    },
+    "facing=south,wall_side=2": {
+      "model": "mtr_rope_platform_doors:block/post_2",
+      "y": 180
+    },
+    "facing=west,wall_side=0": {
+      "model": "mtr_rope_platform_doors:block/post",
+      "y": 270
+    },
+    "facing=west,wall_side=1": {
+      "model": "mtr_rope_platform_doors:block/post_1",
+      "y": 270
+    },
+    "facing=west,wall_side=2": {
+      "model": "mtr_rope_platform_doors:block/post_2",
+      "y": 270
+    }
+  }
+}
