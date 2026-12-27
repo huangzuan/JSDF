@@ -16,7 +16,6 @@ import java.util.*;
 
 public final class DoorNetwork extends PersistentState {
     private static final int LEGACY_MAX_SPAN = 64;
-    private static final Type<DoorNetwork> TYPE = new Type<>(DoorNetwork::new, DoorNetwork::read, null);
     private final Set<BlockPos> posts = new HashSet<>();
     private final Map<Long, Set<BlockPos>> postsByChunk = new HashMap<>();
     private final Map<BlockPos, BlockPos> columns = new HashMap<>();
@@ -38,7 +37,7 @@ public final class DoorNetwork extends PersistentState {
     private boolean changing;
 
     static DoorNetwork get(ServerWorld world) {
-        return world.getPersistentStateManager().getOrCreate(TYPE, RopeDoors.ID);
+        return world.getPersistentStateManager().getOrCreate(DoorNetwork::read, DoorNetwork::new, RopeDoors.ID);
     }
 
     void chunkLoaded(ChunkPos chunk) {

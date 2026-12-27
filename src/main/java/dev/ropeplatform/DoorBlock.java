@@ -120,7 +120,7 @@ public class DoorBlock extends Block {
     }
 
     @Override
-    public net.minecraft.item.ItemStack getPickStack(net.minecraft.world.WorldView world, BlockPos pos, BlockState state) {
+    public net.minecraft.item.ItemStack getPickStack(net.minecraft.world.BlockView world, BlockPos pos, BlockState state) {
         if (isPost()) return Accent.pick(this, state);
         if (kind == Kind.COLUMN) return Accent.pick(world.getBlockState(pos.down()).getBlock(), state);
         return super.getPickStack(world, pos, state);

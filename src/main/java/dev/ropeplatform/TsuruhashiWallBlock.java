@@ -10,7 +10,7 @@ import net.minecraft.util.DyeColor;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.shape.VoxelShape;
 import net.minecraft.world.BlockView;
-import net.minecraft.world.WorldView;
+
 
 final class TsuruhashiWallBlock extends Block {
     TsuruhashiWallBlock(Settings settings) {
@@ -34,7 +34,7 @@ final class TsuruhashiWallBlock extends Block {
     }
 
     @Override
-    public ItemStack getPickStack(WorldView world, BlockPos pos, BlockState state) {
+    public ItemStack getPickStack(BlockView world, BlockPos pos, BlockState state) {
         return Accent.pick(this, state);
     }
 }

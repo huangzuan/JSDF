@@ -16,7 +16,7 @@ import net.minecraft.util.shape.VoxelShape;
 import net.minecraft.world.BlockView;
 import net.minecraft.world.World;
 import net.minecraft.world.WorldAccess;
-import net.minecraft.world.WorldView;
+
 
 class GlassGate extends Block {
     static final IntProperty PART = IntProperty.of("part", 0, 3);
@@ -125,16 +125,16 @@ class GlassGate extends Block {
     }
 
     @Override
-    public BlockState onBreak(World world, BlockPos pos, BlockState state, PlayerEntity player) {
+    public void onBreak(World world, BlockPos pos, BlockState state, PlayerEntity player) {
         int part = state.get(PART);
         if (this != RopeDoors.GATE3 || part == 3) {
             creativeBreak(world, pos, state.get(DoorBlock.FACING), part < 2 ? part : part + width, player);
         }
-        return super.onBreak(world, pos, state, player);
+        super.onBreak(world, pos, state, player);
     }
 
     @Override
-    public ItemStack getPickStack(WorldView world, BlockPos pos, BlockState state) {
+    public ItemStack getPickStack(BlockView world, BlockPos pos, BlockState state) {
         return Accent.pick(this, state);
     }
 

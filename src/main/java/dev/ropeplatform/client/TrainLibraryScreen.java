@@ -315,7 +315,7 @@ public final class TrainLibraryScreen extends Screen {
         return super.mouseDragged(x, y, button, dx, dy);
     }
 
-    @Override public boolean mouseScrolled(double x, double y, double horizontal, double vertical) {
+    @Override public boolean mouseScrolled(double x, double y, double vertical) {
         int step = (int) Math.signum(vertical);
         if (!browsing && x < previewX) {
             compositionScroll = clampScroll(compositionScroll - step, composition.size(), homeRows());
@@ -356,7 +356,7 @@ public final class TrainLibraryScreen extends Screen {
     }
     // The opaque panels are drawn before the model. Screen.render would
     // otherwise paint Minecraft's default background over those panels.
-    @Override public void renderBackground(DrawContext context, int mouseX, int mouseY, float delta) {}
+    @Override public void renderBackground(DrawContext context) {}
     @Override public void removed() { preview.close(); }
     @Override public boolean shouldPause() { return false; }
 }

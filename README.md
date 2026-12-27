@@ -2,13 +2,13 @@
 
 **Japanese Station Decoration Facilities**
 
-![Minecraft](https://img.shields.io/badge/Minecraft-1.20.4-398552) ![Fabric](https://img.shields.io/badge/Fabric-0.20.1-b49a6d) ![MTR](https://img.shields.io/badge/MTR-4.0.5-1464a0) [![MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-398552) ![Fabric](https://img.shields.io/badge/Fabric-0.20.1-b49a6d) ![MTR](https://img.shields.io/badge/MTR-4.0.5-1464a0) [![MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
 [源码](https://github.com/huangzuan/JSDF) · [Bug 反馈](https://github.com/huangzuan/JSDF/issues) · [MIT 许可证](LICENSE)
 
 原项目名称：MTR Rope Platform Doors
 
-Minecraft 1.20.4 · Fabric Loader 0.20.1 · MTR 4.0.5 · Fabric API 0.97.3+1.20.4 · Java 17 运行环境
+Minecraft 1.20.1 · Fabric Loader 0.20.1 · MTR 4.0.5 · Fabric API 0.92.6+1.20.1 · Java 17 运行环境
 
 JSDF 是 Minecraft Transit Railway（MTR）的独立附属模组，主要提供日式车站装饰设施、站台安全门、车辆选择界面及列车显示系统扩展，并配套提供独立的近铁列车资源包。
 

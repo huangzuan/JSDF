@@ -44,7 +44,7 @@ final class FixedPanelBlock extends Block {
 
     @Override
     public net.minecraft.item.ItemStack getPickStack(
-            net.minecraft.world.WorldView world,
+            net.minecraft.world.BlockView world,
             BlockPos pos,
             BlockState state) {
         return Accent.pick(this, state);

@@ -116,11 +116,13 @@ final class DepartureRenderer implements BlockEntityRenderer<DepartureBoard.Enti
         int secondRow = visible.size() < 2 ? -1 : visible.get(1 + (int) ((now / 10000) % (visible.size() - 1)));
         boolean wide = board.getCachedState().isOf(RopeDoors.WIDE_BOARD);
         boolean warning = false;
+        int row = 0;
         for (int index : visible) {
             boolean firstRow = index == visible.get(0);
-            if (!firstRow && index != secondRow) continue;
+            if (wide && row == 3) break;
+            if (!wide && !firstRow && index != secondRow) continue;
             ArrivalResponse train = upcoming.get(index);
-            int y = firstRow ? 20 : wide ? 44 : 58;
+            int y = wide ? 20 + 19 * row++ : firstRow ? 20 : 58;
             if (firstRow) {
                 if (!tracks && !shared) {
                     matrices.push();
@@ -234,11 +236,11 @@ final class DepartureRenderer implements BlockEntityRenderer<DepartureBoard.Enti
                 label(matrices, buffers, train.getPlatformName(), 323, board.alternating ? y - 1 : y - 6, 12, 0xFF000080);
             }
             if (wide) {
-                if (!firstRow) {
+                if (!firstRow && !(warning && row == 3)) {
                     String message = "local".equals(code) ? "各駅に止まります" : stops(line, train, now);
-                    label(matrices, buffers, message, 200, 38, 103, WHITE);
+                    label(matrices, buffers, message, 200, y - 4, 103, WHITE);
                 }
-                if (warning && firstRow) label(matrices, buffers, "電車にご注意ください", 200, 57, 103, 0xFFFF3434);
+                if (warning && firstRow) label(matrices, buffers, "電車にご注意ください", 200, 54, 103, 0xFFFF3434);
             } else if (warning) {
                 label(matrices, buffers, "電車にご注意ください", 76, 54, 228, 0xFFFF3434);
                 break;
@@ -341,14 +343,14 @@ final class DepartureRenderer implements BlockEntityRenderer<DepartureBoard.Enti
         var font = MinecraftClient.getInstance().textRenderer;
         matrices.push();
         matrices.translate(x, y, x == 323 || x == 1 ? .1 : 0);
-        float height = x == 13 ? 24 : y == 24 || y == 62 ? 6
-                : x == 75 && (y == 12 || y == 50 || y == 36) ? 7 : x == 75 || y == 54 ? 10 : 9;
+        float height = x == 13 ? 24 : y == 24 || y == 43 || y == 62 ? 6
+                : x == 75 && (y == 12 || y == 50 || y == 31) ? 7 : x == 75 || y == 54 ? 10 : 9;
         if (x == 158) {
-            height = y == 14 || y == 52 || y == 38 ? 16 : y == 12 || y == 50 || y == 36 ? 12 : 7;
+            height = y == 14 || y == 52 || y == 33 ? 16 : y == 12 || y == 50 || y == 31 ? 12 : 7;
         }
         if (x == 255) height = 15;
         if (y == 7) height = 4;
-        if (x == 200) height = y == 57 ? 9 : 6;
+        if (x == 200) height = 6;
         if (x == 75 && height == 10) height = 12;
         if (x == 1) height = 14;
         if (x == 323) height = y == 19 || y == 57 ? 10 : 13;

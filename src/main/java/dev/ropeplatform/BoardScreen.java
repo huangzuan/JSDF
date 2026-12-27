@@ -114,7 +114,6 @@ final class BoardScreen extends Screen {
             int slot = i;
             rows[i] = choice("", content, y + 120 + i * 19, available, () -> !hidden[slot],
                     () -> hidden[slot] = !hidden[slot]);
-            rows[i].setHeight(18);
             rows[i].update = this::updateRows;
         }
         updateRows();
@@ -134,7 +133,7 @@ final class BoardScreen extends Screen {
         private Runnable update = () -> {};
 
         Choice(String label, int x, int y, int width, java.util.function.BooleanSupplier selected, Runnable action) {
-            super(x, y, width, 22, Text.literal(label), button -> action.run(), DEFAULT_NARRATION_SUPPLIER);
+            super(x, y, width, label.isEmpty() ? 18 : 22, Text.literal(label), button -> action.run(), DEFAULT_NARRATION_SUPPLIER);
             this.selected = selected;
         }
 
@@ -145,7 +144,7 @@ final class BoardScreen extends Screen {
         }
 
         @Override
-        public void renderWidget(DrawContext context, int mouseX, int mouseY, float delta) {
+        public void renderButton(DrawContext context, int mouseX, int mouseY, float delta) {
             boolean active = selected.getAsBoolean();
             int x = getX(), y = getY();
             context.fill(x, y, x + getWidth(), y + getHeight(), active ? 0xFF294449 : 0xFF1D2B35);
