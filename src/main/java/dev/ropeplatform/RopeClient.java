@@ -19,6 +19,7 @@ import net.minecraft.util.math.RotationAxis;
 public final class RopeClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
+        BoardScreen.register();
         net.fabricmc.fabric.api.resource.ResourceManagerHelper.get(net.minecraft.resource.ResourceType.CLIENT_RESOURCES)
                 .registerReloadListener(new DirectionSigns());
         net.fabricmc.fabric.api.resource.ResourceManagerHelper.get(net.minecraft.resource.ResourceType.CLIENT_RESOURCES)
@@ -29,6 +30,7 @@ public final class RopeClient implements ClientModInitializer {
         for (Accent item : Accent.ITEMS) {
             ColorProviderRegistry.ITEM.register((stack, tint) -> accent(item.color), item);
         }
+        BlockEntityRendererRegistry.register(RopeDoors.BOARD_DATA, context -> new DepartureRenderer());
         BlockEntityRendererRegistry.register(RopeDoors.GLASS_DATA, context -> new GlassRenderer());
         BlockEntityRendererRegistry.register(RopeDoors.RENDER_DATA, context -> new Renderer());
         RopeDoors.LOG.info("   ╰─● CLIENT  │ 站台门渲染与方向幕监听已注册");
@@ -104,14 +106,14 @@ public final class RopeClient implements ClientModInitializer {
                 matrices.pop();
 
                 int terminals = entity.terminals(side);
-                if ((terminals & 1) != 0) drawShoe(matrices, buffers, entity.start(side), bottom, top, light, overlay);
-                if ((terminals & 2) != 0) drawShoe(matrices, buffers, entity.end(side), bottom, top, light, overlay);
+                if ((terminals & 1) != 0) drawShoe(matrices, buffers, entity.start(side), -2F / 16F, bottom, top, light, overlay);
+                if ((terminals & 2) != 0) drawShoe(matrices, buffers, entity.end(side), 2F / 16F, bottom, top, light, overlay);
             }
 
             matrices.pop();
         }
 
-        private void drawShoe(MatrixStack matrices, VertexConsumerProvider buffers, float x,
+        private void drawShoe(MatrixStack matrices, VertexConsumerProvider buffers, float x, float mastOffset,
                               float bottom, float top,
                               int light, int overlay) {
             matrices.push();
@@ -121,7 +123,7 @@ public final class RopeClient implements ClientModInitializer {
 
             if (top > housing) {
                 matrices.push();
-                matrices.translate(x, housing, 0);
+                matrices.translate(x + mastOffset, housing, 0);
 
                 // The guide extends half a pixel above the top cable at full lift.
                 matrices.scale(1, top - housing + 0.5F / 16, 1);

@@ -204,5 +204,14 @@
   "item.mtr_rope_platform_doors.rope_connector.cancelled": "Selection cleared",
   "item.mtr_rope_platform_doors.rope_connector.linked": "Connected",
   "item.mtr_rope_platform_doors.rope_connector.removed": "Disconnected",
-  "item.mtr_rope_platform_doors.rope_connector.failed": "Check alignment, distance and obstructions"
+  "item.mtr_rope_platform_doors.rope_connector.failed": "Check alignment, distance and obstructions",
+  "block.mtr_rope_platform_doors.departure_board": "Single-sided Departure board (Left)",
+  "block.mtr_rope_platform_doors.departure_board_right": "Single-sided Departure board (Right)",
+  "block.mtr_rope_platform_doors.limited_board": "Limited express board (Left)",
+  "block.mtr_rope_platform_doors.limited_board_right": "Limited express board (Right)",
+  "block.mtr_rope_platform_doors.double_board": "Double-sided Departure board (Left)",
+  "block.mtr_rope_platform_doors.double_board_right": "Double-sided Departure board (Right)",
+  "block.mtr_rope_platform_doors.track_board": "Departure board (Track per train)",
+  "block.mtr_rope_platform_doors.board_pole": "Departure board support pole",
+  "block.mtr_rope_platform_doors.wide_board": "Osaka-Uehommachi · Wide LCD departure board"
 }

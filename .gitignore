@@ -1,7 +1,28 @@
+# Gradle
 .gradle/
-.fabric/
-.deps/
-build/
+
+# Runtime
 run/
-._*
+logs/
+crash-reports/
+backups/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.class
+
+# macOS
 .DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Temporary build files
+/build/tmp/
+/build/staging/
+/build/reports/
+/build/classes/
+/build/generated/
+/build/resources/

@@ -1,0 +1,363 @@
+﻿车名,条目,地板纹理匹配,床下壳体块数,前转向架资源,标准弓头对数,坐垫高度匹配块数（非座位数）,绑定LCD面,绑定LED面,车头方向幕配置,侧面方向幕配置,有配置但无同名面,车体资源
+近鉄5800系 DF13 L/Cカー 先頭電動車 A ロング,kintetsu_5800_cab_a,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800:models/cab_a.bbmodel
+近鉄5800系 DF13 L/Cカー 先頭電動車 A クロス,kintetsu_5800_cab_a_cross,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800:models/cab_a_cross.bbmodel
+近鉄5800系 DF13 L/Cカー 中間電動車 ロング,kintetsu_5800_motor,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800:models/motor.bbmodel
+近鉄5800系 DF13 L/Cカー 中間電動車 クロス,kintetsu_5800_motor_cross,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800:models/motor_cross.bbmodel
+近鉄5800系 DF13 L/Cカー 中間付随車 ロング,kintetsu_5800_trailer,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800:models/trailer.bbmodel
+近鉄5800系 DF13 L/Cカー 中間付随車 クロス,kintetsu_5800_trailer_cross,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800:models/trailer_cross.bbmodel
+近鉄5800系 DF13 L/Cカー 先頭付随車 B ロング,kintetsu_5800_cab_b,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800:models/cab_b.bbmodel
+近鉄5800系 DF13 L/Cカー 先頭付随車 B クロス,kintetsu_5800_cab_b_cross,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800:models/cab_b_cross.bbmodel
+近鉄5800系 DF13 L/Cカー サ5710形 トイレ付 带厕所 ロング,kintetsu_5800_trailer_wc,S,121,kintetsu5800:models/bogie.bbmodel,0.0,39,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800:models/trailer_wc.bbmodel
+近鉄5800系 DF13 L/Cカー サ5710形 トイレ付 带厕所 クロス,kintetsu_5800_trailer_wc_cross,S,121,kintetsu5800:models/bogie.bbmodel,0.0,39,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800:models/trailer_wc_cross.bbmodel
+近鉄5800系 DF13 L/Cカー 重联 B 併結用 ロング,kintetsu_5800_link_b,S,138,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800:models/link_b.bbmodel
+近鉄5800系 DF13 L/Cカー 重联 B 併結用 クロス,kintetsu_5800_link_b_cross,S,138,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800:models/link_b_cross.bbmodel
+近鉄5800系 DF13 L/Cカー 重联 A 併結用 ロング,kintetsu_5800_link_a,S,138,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800:models/link_a.bbmodel
+近鉄5800系 DF13 L/Cカー 重联 A 併結用 クロス,kintetsu_5800_link_a_cross,S,138,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800:models/link_a_cross.bbmodel
+近鉄1620系 VG25 LED モ1625 ロング,kintetsu_1620_cab_1,B,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_a.bbmodel
+近鉄1620系 VG25 LED サ1775 ロング,kintetsu_1620_trailer,B,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1620系 VG25 LED モ1675 ロング,kintetsu_1620_trailer_m,B,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/motor.bbmodel
+近鉄1620系 VG25 LED ク1725 ロング,kintetsu_1620_cab_2,B,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b.bbmodel
+近鉄1620系 VG25 表示器なし 无屏 モ1625 ロング,kintetsu_1620_plain_cab_1,B,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_a_plain.bbmodel
+近鉄1620系 VG25 表示器なし 无屏 サ1775 ロング,kintetsu_1620_plain_trailer,B,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,0,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer_plain.bbmodel
+近鉄1620系 VG25 表示器なし 无屏 モ1675 ロング,kintetsu_1620_plain_trailer_m,B,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,0,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/motor_plain.bbmodel
+近鉄1620系 VG25 表示器なし 无屏 ク1725 ロング,kintetsu_1620_plain_cab_2,B,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b_plain.bbmodel
+近鉄1620系 VG22 LCD モ1622 ロング,kintetsu_1620_lcd_cab_1,B,134,kintetsu1620:models/bogie.bbmodel,1.0,50,4,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_a_lcd.bbmodel
+近鉄1620系 VG22 LCD サ1772 ロング,kintetsu_1620_lcd_trailer,B,121,kintetsu1620:models/bogie.bbmodel,0.0,52,4,0,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer_lcd.bbmodel
+近鉄1620系 VG22 LCD モ1672 ロング,kintetsu_1620_lcd_trailer_m,B,121,kintetsu1620:models/bogie.bbmodel,1.0,52,4,0,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/motor_lcd.bbmodel
+近鉄1620系 VG22 LCD ク1722 ロング,kintetsu_1620_lcd_cab_2,B,134,kintetsu1620:models/bogie.bbmodel,0.0,50,4,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b_lcd.bbmodel
+近鉄1620系 VG23 更新車 ワイドLCD モ1623 ロング,kintetsu_1620_vg23_cab_1,A,134,kintetsu1620:models/bogie.bbmodel,1.0,50,4,0,vc60:front,vc60:side,,kintetsu1620:models/cab_a_vg23.bbmodel
+近鉄1620系 VG23 更新車 ワイドLCD サ1773 ロング,kintetsu_1620_vg23_trailer,A,121,kintetsu1620:models/bogie.bbmodel,0.0,52,4,0,无显示面,vc60:side,,kintetsu1620:models/trailer_vg23.bbmodel
+近鉄1620系 VG23 更新車 ワイドLCD モ1673 ロング,kintetsu_1620_vg23_trailer_m,A,121,kintetsu1620:models/bogie.bbmodel,1.0,52,4,0,无显示面,vc60:side,,kintetsu1620:models/motor_vg23.bbmodel
+近鉄1620系 VG23 更新車 ワイドLCD ク1723 ロング,kintetsu_1620_vg23_cab_2,A,134,kintetsu1620:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1620:models/cab_b_vg23.bbmodel
+近鉄1252系 VE52 更新仕様 LCD モ1252 ロング,kintetsu_1252_ve52_cab_1,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1252:models/cab_a_ve52.bbmodel
+近鉄1252系 VE52 更新仕様 LCD ク1352 ロング,kintetsu_1252_ve52_cab_2,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1252:models/cab_b_ve52.bbmodel
+近鉄1252系 VE52 更新仕様 LCD モ1252 ロング 併結,kintetsu_1252_ve52_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1252:models/link_a_ve52.bbmodel
+近鉄1252系 VE52 更新仕様 LCD ク1352 ロング 併結,kintetsu_1252_ve52_link_b,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1252:models/link_b_ve52.bbmodel
+近鉄1252系 VE58 LED モ1258 ロング,kintetsu_1252_ve58_cab_1,V,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1252:models/cab_a_ve58.bbmodel
+近鉄1252系 VE58 LED ク1358 ロング,kintetsu_1252_ve58_cab_2,V,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1252:models/cab_b_ve58.bbmodel
+近鉄1252系 VE58 LED モ1258 ロング 併結,kintetsu_1252_ve58_link_a,V,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1252:models/link_a_ve58.bbmodel
+近鉄1252系 VE58 LED ク1358 ロング 併結,kintetsu_1252_ve58_link_b,V,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1252:models/link_b_ve58.bbmodel
+近鉄1252系 VE77 東武8000系 LED モ1277 ロング,kintetsu_1252_ve77_cab_1,B,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,vc60:front,vc60:side,,kintetsu1252:models/cab_a_ve77.bbmodel
+近鉄1252系 VE77 東武8000系 LED ク1377 ロング,kintetsu_1252_ve77_cab_2,B,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,vc60:front,vc60:side,,kintetsu1252:models/cab_b_ve77.bbmodel
+近鉄1252系 VE77 東武8000系 LED モ1277 ロング 併結,kintetsu_1252_ve77_link_a,B,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,无显示面,vc60:side,,kintetsu1252:models/link_a_ve77.bbmodel
+近鉄1252系 VE77 東武8000系 LED ク1377 ロング 併結,kintetsu_1252_ve77_link_b,B,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,无显示面,vc60:side,,kintetsu1252:models/link_b_ve77.bbmodel
+近鉄1252系 VE63 LED モ1263 ロング,kintetsu_1252_ve63_cab_1,B,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1252:models/cab_a_ve63.bbmodel
+近鉄1252系 VE63 LED ク1363 ロング,kintetsu_1252_ve63_cab_2,B,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1252:models/cab_b_ve63.bbmodel
+近鉄1252系 VE63 LED モ1263 ロング 併結,kintetsu_1252_ve63_link_a,B,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1252:models/link_a_ve63.bbmodel
+近鉄1252系 VE63 LED ク1363 ロング 併結,kintetsu_1252_ve63_link_b,B,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1252:models/link_b_ve63.bbmodel
+近鉄5800系 DH03 ロング モ5803,kintetsu_5800set_dh03_long_5803,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh03_5803.bbmodel
+近鉄5800系 DH03 ロング サ5703,kintetsu_5800set_dh03_long_5703,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh03_5703.bbmodel
+近鉄5800系 DH03 ロング モ5603,kintetsu_5800set_dh03_long_5603,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh03_5603.bbmodel
+近鉄5800系 DH03 ロング サ5503,kintetsu_5800set_dh03_long_5503,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh03_5503.bbmodel
+近鉄5800系 DH03 ロング モ5403,kintetsu_5800set_dh03_long_5403,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh03_5403.bbmodel
+近鉄5800系 DH03 ロング ク5303,kintetsu_5800set_dh03_long_5303,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh03_5303.bbmodel
+近鉄5800系 DH03 クロス モ5803,kintetsu_5800set_dh03_transverse_5803,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh03_5803_cross.bbmodel
+近鉄5800系 DH03 クロス サ5703,kintetsu_5800set_dh03_transverse_5703,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh03_5703_cross.bbmodel
+近鉄5800系 DH03 クロス モ5603,kintetsu_5800set_dh03_transverse_5603,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh03_5603_cross.bbmodel
+近鉄5800系 DH03 クロス サ5503,kintetsu_5800set_dh03_transverse_5503,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh03_5503_cross.bbmodel
+近鉄5800系 DH03 クロス モ5403,kintetsu_5800set_dh03_transverse_5403,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh03_5403_cross.bbmodel
+近鉄5800系 DH03 クロス ク5303,kintetsu_5800set_dh03_transverse_5303,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh03_5303_cross.bbmodel
+近鉄5800系 DH04 ロング モ5804,kintetsu_5800set_dh04_long_5804,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5804.bbmodel
+近鉄5800系 DH04 ロング サ5704,kintetsu_5800set_dh04_long_5704,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5704.bbmodel
+近鉄5800系 DH04 ロング モ5604,kintetsu_5800set_dh04_long_5604,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5604.bbmodel
+近鉄5800系 DH04 ロング サ5504,kintetsu_5800set_dh04_long_5504,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5504.bbmodel
+近鉄5800系 DH04 ロング モ5404,kintetsu_5800set_dh04_long_5404,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5404.bbmodel
+近鉄5800系 DH04 ロング ク5304,kintetsu_5800set_dh04_long_5304,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5304.bbmodel
+近鉄5800系 DH04 クロス モ5804,kintetsu_5800set_dh04_transverse_5804,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5804_cross.bbmodel
+近鉄5800系 DH04 クロス サ5704,kintetsu_5800set_dh04_transverse_5704,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5704_cross.bbmodel
+近鉄5800系 DH04 クロス モ5604,kintetsu_5800set_dh04_transverse_5604,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5604_cross.bbmodel
+近鉄5800系 DH04 クロス サ5504,kintetsu_5800set_dh04_transverse_5504,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5504_cross.bbmodel
+近鉄5800系 DH04 クロス モ5404,kintetsu_5800set_dh04_transverse_5404,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5404_cross.bbmodel
+近鉄5800系 DH04 クロス ク5304,kintetsu_5800set_dh04_transverse_5304,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5304_cross.bbmodel
+近鉄5800系 DH05 ロング モ5805,kintetsu_5800set_dh05_long_5805,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh05_5805.bbmodel
+近鉄5800系 DH05 ロング サ5705,kintetsu_5800set_dh05_long_5705,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh05_5705.bbmodel
+近鉄5800系 DH05 ロング モ5605,kintetsu_5800set_dh05_long_5605,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh05_5605.bbmodel
+近鉄5800系 DH05 ロング サ5505,kintetsu_5800set_dh05_long_5505,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh05_5505.bbmodel
+近鉄5800系 DH05 ロング モ5405,kintetsu_5800set_dh05_long_5405,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh05_5405.bbmodel
+近鉄5800系 DH05 ロング ク5305,kintetsu_5800set_dh05_long_5305,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh05_5305.bbmodel
+近鉄5800系 DH05 クロス モ5805,kintetsu_5800set_dh05_transverse_5805,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh05_5805_cross.bbmodel
+近鉄5800系 DH05 クロス サ5705,kintetsu_5800set_dh05_transverse_5705,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh05_5705_cross.bbmodel
+近鉄5800系 DH05 クロス モ5605,kintetsu_5800set_dh05_transverse_5605,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh05_5605_cross.bbmodel
+近鉄5800系 DH05 クロス サ5505,kintetsu_5800set_dh05_transverse_5505,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh05_5505_cross.bbmodel
+近鉄5800系 DH05 クロス モ5405,kintetsu_5800set_dh05_transverse_5405,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh05_5405_cross.bbmodel
+近鉄5800系 DH05 クロス ク5305,kintetsu_5800set_dh05_transverse_5305,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh05_5305_cross.bbmodel
+近鉄5800系 DF11 ロング モ5811,kintetsu_5800set_df11_long_5811,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/df11_5811.bbmodel
+近鉄5800系 DF11 ロング サ5711 WC,kintetsu_5800set_df11_long_5711,S,121,kintetsu5800:models/bogie.bbmodel,0.0,39,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/df11_5711.bbmodel
+近鉄5800系 DF11 ロング モ5611,kintetsu_5800set_df11_long_5611,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/df11_5611.bbmodel
+近鉄5800系 DF11 ロング サ5511,kintetsu_5800set_df11_long_5511,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/df11_5511.bbmodel
+近鉄5800系 DF11 ロング モ5411,kintetsu_5800set_df11_long_5411,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/df11_5411.bbmodel
+近鉄5800系 DF11 ロング ク5311,kintetsu_5800set_df11_long_5311,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/df11_5311.bbmodel
+近鉄5800系 DF11 クロス モ5811,kintetsu_5800set_df11_transverse_5811,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/df11_5811_cross.bbmodel
+近鉄5800系 DF11 クロス サ5711 WC,kintetsu_5800set_df11_transverse_5711,S,121,kintetsu5800:models/bogie.bbmodel,0.0,39,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/df11_5711_cross.bbmodel
+近鉄5800系 DF11 クロス モ5611,kintetsu_5800set_df11_transverse_5611,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/df11_5611_cross.bbmodel
+近鉄5800系 DF11 クロス サ5511,kintetsu_5800set_df11_transverse_5511,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/df11_5511_cross.bbmodel
+近鉄5800系 DF11 クロス モ5411,kintetsu_5800set_df11_transverse_5411,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/df11_5411_cross.bbmodel
+近鉄5800系 DF11 クロス ク5311,kintetsu_5800set_df11_transverse_5311,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/df11_5311_cross.bbmodel
+近鉄5800系 DG12 ロング モ5812,kintetsu_5800set_dg12_long_5812,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dg12_5812.bbmodel
+近鉄5800系 DG12 ロング サ5712 WC,kintetsu_5800set_dg12_long_5712,S,121,kintetsu5800:models/bogie.bbmodel,0.0,39,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dg12_5712.bbmodel
+近鉄5800系 DG12 ロング モ5612,kintetsu_5800set_dg12_long_5612,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dg12_5612.bbmodel
+近鉄5800系 DG12 ロング ク5312,kintetsu_5800set_dg12_long_5312,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dg12_5312.bbmodel
+近鉄5800系 DG12 クロス モ5812,kintetsu_5800set_dg12_transverse_5812,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dg12_5812_cross.bbmodel
+近鉄5800系 DG12 クロス サ5712 WC,kintetsu_5800set_dg12_transverse_5712,S,121,kintetsu5800:models/bogie.bbmodel,0.0,39,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dg12_5712_cross.bbmodel
+近鉄5800系 DG12 クロス モ5612,kintetsu_5800set_dg12_transverse_5612,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dg12_5612_cross.bbmodel
+近鉄5800系 DG12 クロス ク5312,kintetsu_5800set_dg12_transverse_5312,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dg12_5312_cross.bbmodel
+近鉄1249系 VE49 更新仕様 LCD モ1249 ロング,kintetsu_1249_ve49_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1249:models/cab_a_ve49.bbmodel
+近鉄1249系 VE49 更新仕様 LCD ク1349 ロング,kintetsu_1249_ve49_cab_2,A,134,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1249:models/cab_b_ve49.bbmodel
+近鉄1249系 VE49 更新仕様 LCD モ1249 ロング 併結,kintetsu_1249_ve49_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1249:models/link_a_ve49.bbmodel
+近鉄1249系 VE49 更新仕様 LCD ク1349 ロング 併結,kintetsu_1249_ve49_link_b,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1249:models/link_b_ve49.bbmodel
+近鉄1233系 VE33 更新仕様 LCD モ1233 ロング,kintetsu_1233_ve33_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1233:models/cab_a_ve33.bbmodel
+近鉄1233系 VE33 更新仕様 LCD ク1333 ロング,kintetsu_1233_ve33_cab_2,A,134,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1233:models/cab_b_ve33.bbmodel
+近鉄1233系 VE33 更新仕様 LCD モ1233 ロング 併結,kintetsu_1233_ve33_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1233:models/link_a_ve33.bbmodel
+近鉄1233系 VE33 更新仕様 LCD ク1333 ロング 併結,kintetsu_1233_ve33_link_b,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1233:models/link_b_ve33.bbmodel
+近鉄1233系 VE34 更新仕様 LCD モ1234 ロング,kintetsu_1233_ve34_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1233:models/cab_a_ve34.bbmodel
+近鉄1233系 VE34 更新仕様 LCD ク1334 ロング,kintetsu_1233_ve34_cab_2,A,134,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1233:models/cab_b_ve34.bbmodel
+近鉄1233系 VE34 更新仕様 LCD モ1234 ロング 併結,kintetsu_1233_ve34_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1233:models/link_a_ve34.bbmodel
+近鉄1233系 VE34 更新仕様 LCD ク1334 ロング 併結,kintetsu_1233_ve34_link_b,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1233:models/link_b_ve34.bbmodel
+近鉄1233系 VE35 更新仕様 LCD モ1235 ロング,kintetsu_1233_ve35_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1233:models/cab_a_ve35.bbmodel
+近鉄1233系 VE35 更新仕様 LCD ク1335 ロング,kintetsu_1233_ve35_cab_2,A,134,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1233:models/cab_b_ve35.bbmodel
+近鉄1233系 VE35 更新仕様 LCD モ1235 ロング 併結,kintetsu_1233_ve35_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1233:models/link_a_ve35.bbmodel
+近鉄1233系 VE35 更新仕様 LCD ク1335 ロング 併結,kintetsu_1233_ve35_link_b,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1233:models/link_b_ve35.bbmodel
+近鉄1233系 VE41 更新仕様 LCD モ1241 ロング,kintetsu_1233_ve41_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1233:models/cab_a_ve41.bbmodel
+近鉄1233系 VE41 更新仕様 LCD ク1341 ロング,kintetsu_1233_ve41_cab_2,A,134,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1233:models/cab_b_ve41.bbmodel
+近鉄1233系 VE41 更新仕様 LCD モ1241 ロング 併結,kintetsu_1233_ve41_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1233:models/link_a_ve41.bbmodel
+近鉄1233系 VE41 更新仕様 LCD ク1341 ロング 併結,kintetsu_1233_ve41_link_b,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1233:models/link_b_ve41.bbmodel
+近鉄1233系 VE38 更新仕様 LCD モ1238 ロング,kintetsu_1233_ve38_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1233:models/cab_a_ve38.bbmodel
+近鉄1233系 VE38 更新仕様 LCD ク1338 ロング,kintetsu_1233_ve38_cab_2,A,134,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1233:models/cab_b_ve38.bbmodel
+近鉄1233系 VE38 更新仕様 LCD モ1238 ロング 併結,kintetsu_1233_ve38_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1233:models/link_a_ve38.bbmodel
+近鉄1233系 VE38 更新仕様 LCD ク1338 ロング 併結,kintetsu_1233_ve38_link_b,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1233:models/link_b_ve38.bbmodel
+近鉄1233系 VE37 更新仕様 LCD モ1237 ロング,kintetsu_1233_ve37_cab_1,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1233:models/cab_a_ve37.bbmodel
+近鉄1233系 VE37 更新仕様 LCD ク1337 ロング,kintetsu_1233_ve37_cab_2,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1233:models/cab_b_ve37.bbmodel
+近鉄1233系 VE37 更新仕様 LCD モ1237 ロング 併結,kintetsu_1233_ve37_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1233:models/link_a_ve37.bbmodel
+近鉄1233系 VE37 更新仕様 LCD ク1337 ロング 併結,kintetsu_1233_ve37_link_b,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1233:models/link_b_ve37.bbmodel
+近鉄1233系 VC43 更新仕様 LCD モ1243 ロング 名泗コンサルタント,kintetsu_1233_vc43_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1233:models/cab_a_vc43.bbmodel
+近鉄1233系 VC43 更新仕様 LCD ク1343 ロング 名泗コンサルタント,kintetsu_1233_vc43_cab_2,A,134,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1233:models/cab_b_vc43.bbmodel
+近鉄1233系 VC43 更新仕様 LCD モ1243 ロング 併結 名泗コンサルタント,kintetsu_1233_vc43_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1233:models/link_a_vc43.bbmodel
+近鉄1233系 VC43 更新仕様 LCD ク1343 ロング 併結 名泗コンサルタント,kintetsu_1233_vc43_link_b,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1233:models/link_b_vc43.bbmodel
+近鉄1253系 VC55 標準色 更新車 LCD モ1255 ロング,kintetsu_1253_vc55_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1253:models/cab_a_vc55.bbmodel
+近鉄1253系 VC55 標準色 更新車 LCD ク1355 ロング,kintetsu_1253_vc55_cab_2,A,134,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1253:models/cab_b_vc55.bbmodel
+近鉄1253系 VC55 標準色 更新車 LCD モ1255 ロング 併結,kintetsu_1253_vc55_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1253:models/link_a_vc55.bbmodel
+近鉄1253系 VC55 標準色 更新車 LCD ク1355 ロング 併結,kintetsu_1253_vc55_link_b,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1253:models/link_b_vc55.bbmodel
+近鉄1253系 VC56 標準色 更新車 LCD モ1256 ロング,kintetsu_1253_vc56_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1253:models/cab_a_vc56.bbmodel
+近鉄1253系 VC56 標準色 更新車 LCD ク1356 ロング,kintetsu_1253_vc56_cab_2,A,134,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1253:models/cab_b_vc56.bbmodel
+近鉄1253系 VC56 標準色 更新車 LCD モ1256 ロング 併結,kintetsu_1253_vc56_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1253:models/link_a_vc56.bbmodel
+近鉄1253系 VC56 標準色 更新車 LCD ク1356 ロング 併結,kintetsu_1253_vc56_link_b,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1253:models/link_b_vc56.bbmodel
+近鉄1253系 VC61 標準色 LCD モ1261 ロング,kintetsu_1253_vc61_cab_1,V,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1253:models/cab_a_vc61.bbmodel
+近鉄1253系 VC61 標準色 LCD ク1361 ロング,kintetsu_1253_vc61_cab_2,V,134,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1253:models/cab_b_vc61.bbmodel
+近鉄1253系 VC61 標準色 LCD モ1261 ロング 併結,kintetsu_1253_vc61_link_a,V,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,kintetsu5800:rollsign_side,,kintetsu1253:models/link_a_vc61.bbmodel
+近鉄1253系 VC61 標準色 LCD ク1361 ロング 併結,kintetsu_1253_vc61_link_b,V,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,kintetsu5800:rollsign_side,,kintetsu1253:models/link_b_vc61.bbmodel
+近鉄1253系 VC57 1A塗装 更新車 LCD モ1257 ロング,kintetsu_1253_vc57_cab_1,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1253:models/cab_a_vc57.bbmodel
+近鉄1253系 VC57 1A塗装 更新車 LCD ク1357 ロング,kintetsu_1253_vc57_cab_2,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1253:models/cab_b_vc57.bbmodel
+近鉄1253系 VC57 1A塗装 更新車 LCD モ1257 ロング 併結,kintetsu_1253_vc57_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1253:models/link_a_vc57.bbmodel
+近鉄1253系 VC57 1A塗装 更新車 LCD ク1357 ロング 併結,kintetsu_1253_vc57_link_b,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1253:models/link_b_vc57.bbmodel
+近鉄1253系 VC60 1A塗装 車内表示器なし 車外LED モ1260 ロング,kintetsu_1253_vc60_cab_1,S,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,0,vc60:front,vc60:side,,kintetsu1253:models/cab_a_vc60.bbmodel
+近鉄1253系 VC60 1A塗装 車内表示器なし 車外LED ク1360 ロング,kintetsu_1253_vc60_cab_2,S,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,0,vc60:front,vc60:side,,kintetsu1253:models/cab_b_vc60.bbmodel
+近鉄1253系 VC60 1A塗装 車内表示器なし 車外LED モ1260 ロング 併結,kintetsu_1253_vc60_link_a,S,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,0,无显示面,vc60:side,,kintetsu1253:models/link_a_vc60.bbmodel
+近鉄1253系 VC60 1A塗装 車内表示器なし 車外LED ク1360 ロング 併結,kintetsu_1253_vc60_link_b,S,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,0,无显示面,vc60:side,,kintetsu1253:models/link_b_vc60.bbmodel
+近鉄1254系 VC54 A更新 LCD モ1254 ロング,kintetsu_1254_vc54_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1254:models/cab_a_vc54.bbmodel
+近鉄1254系 VC54 A更新 LCD ク1354 ロング,kintetsu_1254_vc54_cab_2,A,134,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1254:models/cab_b_vc54.bbmodel
+近鉄1254系 VC54 A更新 LCD モ1254 ロング 併結,kintetsu_1254_vc54_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1254:models/link_a_vc54.bbmodel
+近鉄1254系 VC54 A更新 LCD ク1354 ロング 併結,kintetsu_1254_vc54_link_b,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1254:models/link_b_vc54.bbmodel
+近鉄1259系 VC59 標準塗装 車内LED モ1259 ロング,kintetsu_1259_vc59_cab_1,S,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1259:models/cab_a_vc59.bbmodel
+近鉄1259系 VC59 標準塗装 車内LED ク1359 ロング,kintetsu_1259_vc59_cab_2,S,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1259:models/cab_b_vc59.bbmodel
+近鉄1259系 VC59 標準塗装 車内LED モ1259 ロング 併結,kintetsu_1259_vc59_link_a,S,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1259:models/link_a_vc59.bbmodel
+近鉄1259系 VC59 標準塗装 車内LED ク1359 ロング 併結,kintetsu_1259_vc59_link_b,S,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1259:models/link_b_vc59.bbmodel
+近鉄1259系 VC65 標準塗装 車内LED モ1265 ロング,kintetsu_1259_vc65_cab_1,V,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1259:models/cab_a_vc65.bbmodel
+近鉄1259系 VC65 標準塗装 車内LED ク1365 ロング,kintetsu_1259_vc65_cab_2,V,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1259:models/cab_b_vc65.bbmodel
+近鉄1259系 VC65 標準塗装 車内LED モ1265 ロング 併結,kintetsu_1259_vc65_link_a,V,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1259:models/link_a_vc65.bbmodel
+近鉄1259系 VC65 標準塗装 車内LED ク1365 ロング 併結,kintetsu_1259_vc65_link_b,V,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1259:models/link_b_vc65.bbmodel
+近鉄1259系 VC66 標準塗装 車内LED モ1266 ロング,kintetsu_1259_vc66_cab_1,V,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1259:models/cab_a_vc66.bbmodel
+近鉄1259系 VC66 標準塗装 車内LED ク1366 ロング,kintetsu_1259_vc66_cab_2,V,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1259:models/cab_b_vc66.bbmodel
+近鉄1259系 VC66 標準塗装 車内LED モ1266 ロング 併結,kintetsu_1259_vc66_link_a,V,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1259:models/link_a_vc66.bbmodel
+近鉄1259系 VC66 標準塗装 車内LED ク1366 ロング 併結,kintetsu_1259_vc66_link_b,V,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1259:models/link_b_vc66.bbmodel
+近鉄1259系 VC67 とばしまメモリー なみの章 車内LED モ1267 ロング,kintetsu_1259_vc67_cab_1,其他,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1259:models/cab_a_vc67.bbmodel
+近鉄1259系 VC67 とばしまメモリー なみの章 車内LED ク1367 ロング,kintetsu_1259_vc67_cab_2,其他,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1259:models/cab_b_vc67.bbmodel
+近鉄1259系 VC67 とばしまメモリー なみの章 車内LED モ1267 ロング 併結,kintetsu_1259_vc67_link_a,其他,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1259:models/link_a_vc67.bbmodel
+近鉄1259系 VC67 とばしまメモリー なみの章 車内LED ク1367 ロング 併結,kintetsu_1259_vc67_link_b,其他,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1259:models/link_b_vc67.bbmodel
+近鉄1259系 VC68 とばしまメモリー うみの章 車内LED モ1268 ロング,kintetsu_1259_vc68_cab_1,其他,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1259:models/cab_a_vc68.bbmodel
+近鉄1259系 VC68 とばしまメモリー うみの章 車内LED ク1368 ロング,kintetsu_1259_vc68_cab_2,其他,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1259:models/cab_b_vc68.bbmodel
+近鉄1259系 VC68 とばしまメモリー うみの章 車内LED モ1268 ロング 併結,kintetsu_1259_vc68_link_a,其他,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1259:models/link_a_vc68.bbmodel
+近鉄1259系 VC68 とばしまメモリー うみの章 車内LED ク1368 ロング 併結,kintetsu_1259_vc68_link_b,其他,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1259:models/link_b_vc68.bbmodel
+近鉄1259系 VC69 標準塗装 車内LED モ1269 ロング,kintetsu_1259_vc69_cab_1,V,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1259:models/cab_a_vc69.bbmodel
+近鉄1259系 VC69 標準塗装 車内LED ク1369 ロング,kintetsu_1259_vc69_cab_2,V,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1259:models/cab_b_vc69.bbmodel
+近鉄1259系 VC69 標準塗装 車内LED モ1269 ロング 併結,kintetsu_1259_vc69_link_a,V,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1259:models/link_a_vc69.bbmodel
+近鉄1259系 VC69 標準塗装 車内LED ク1369 ロング 併結,kintetsu_1259_vc69_link_b,V,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1259:models/link_b_vc69.bbmodel
+近鉄1437系 VW39 標準塗装 車内LCD モ1439 ロング,kintetsu_1437_vw39_cab_1,B,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1437:models/cab_a_vw39.bbmodel
+近鉄1437系 VW39 標準塗装 車内LCD ク1539 ロング,kintetsu_1437_vw39_cab_2,B,134,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1437:models/cab_b_vw39.bbmodel
+近鉄1437系 VW39 標準塗装 車内LCD モ1439 ロング 併結,kintetsu_1437_vw39_link_a,B,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,kintetsu5800:rollsign_side,,kintetsu1437:models/link_a_vw39.bbmodel
+近鉄1437系 VW39 標準塗装 車内LCD ク1539 ロング 併結,kintetsu_1437_vw39_link_b,B,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,kintetsu5800:rollsign_side,,kintetsu1437:models/link_b_vw39.bbmodel
+近鉄1440系 VW40 標準塗装 車内LED モ1440 ロング,kintetsu_1440_vw40_cab_1,B,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1440:models/cab_a_vw40.bbmodel
+近鉄1440系 VW40 標準塗装 車内LED ク1540 ロング,kintetsu_1440_vw40_cab_2,B,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1440:models/cab_b_vw40.bbmodel
+近鉄1440系 VW40 標準塗装 車内LED モ1440 ロング 併結,kintetsu_1440_vw40_link_a,B,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1440:models/link_a_vw40.bbmodel
+近鉄1440系 VW40 標準塗装 車内LED ク1540 ロング 併結,kintetsu_1440_vw40_link_b,B,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1440:models/link_b_vw40.bbmodel
+近鉄1437系 VW41 標準塗装 車内LCD モ1441 ロング,kintetsu_1437_vw41_cab_1,V,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1437:models/cab_a_vw41.bbmodel
+近鉄1437系 VW41 標準塗装 車内LCD ク1541 ロング,kintetsu_1437_vw41_cab_2,V,134,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1437:models/cab_b_vw41.bbmodel
+近鉄1437系 VW41 標準塗装 車内LCD モ1441 ロング 併結,kintetsu_1437_vw41_link_a,V,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,kintetsu5800:rollsign_side,,kintetsu1437:models/link_a_vw41.bbmodel
+近鉄1437系 VW41 標準塗装 車内LCD ク1541 ロング 併結,kintetsu_1437_vw41_link_b,V,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,kintetsu5800:rollsign_side,,kintetsu1437:models/link_b_vw41.bbmodel
+近鉄1437系 VW42 標準塗装 車内LED モ1442 ロング,kintetsu_1437_vw42_cab_1,B,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1437:models/cab_a_vw42.bbmodel
+近鉄1437系 VW42 標準塗装 車内LED ク1542 ロング,kintetsu_1437_vw42_cab_2,B,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1437:models/cab_b_vw42.bbmodel
+近鉄1437系 VW42 標準塗装 車内LED モ1442 ロング 併結,kintetsu_1437_vw42_link_a,B,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1437:models/link_a_vw42.bbmodel
+近鉄1437系 VW42 標準塗装 車内LED ク1542 ロング 併結,kintetsu_1437_vw42_link_b,B,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1437:models/link_b_vw42.bbmodel
+近鉄1437系 VW43 標準塗装 車内LED モ1443 ロング,kintetsu_1437_vw43_cab_1,V,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1437:models/cab_a_vw43.bbmodel
+近鉄1437系 VW43 標準塗装 車内LED ク1543 ロング,kintetsu_1437_vw43_cab_2,V,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1437:models/cab_b_vw43.bbmodel
+近鉄1437系 VW43 標準塗装 車内LED モ1443 ロング 併結,kintetsu_1437_vw43_link_a,V,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1437:models/link_a_vw43.bbmodel
+近鉄1437系 VW43 標準塗装 車内LED ク1543 ロング 併結,kintetsu_1437_vw43_link_b,V,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1437:models/link_b_vw43.bbmodel
+近鉄5800系 DH04 刀剣乱舞ONLINE風 ロング モ5804,kintetsu_5800set_dh04_historic_touken_long_5804,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5804.bbmodel
+近鉄5800系 DH04 刀剣乱舞ONLINE風 ロング サ5704,kintetsu_5800set_dh04_historic_touken_long_5704,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5704.bbmodel
+近鉄5800系 DH04 刀剣乱舞ONLINE風 ロング モ5604,kintetsu_5800set_dh04_historic_touken_long_5604,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5604.bbmodel
+近鉄5800系 DH04 刀剣乱舞ONLINE風 ロング サ5504,kintetsu_5800set_dh04_historic_touken_long_5504,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5504.bbmodel
+近鉄5800系 DH04 刀剣乱舞ONLINE風 ロング モ5404,kintetsu_5800set_dh04_historic_touken_long_5404,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5404.bbmodel
+近鉄5800系 DH04 刀剣乱舞ONLINE風 ロング ク5304,kintetsu_5800set_dh04_historic_touken_long_5304,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5304.bbmodel
+近鉄5800系 DH04 刀剣乱舞ONLINE風 クロス モ5804,kintetsu_5800set_dh04_historic_touken_transverse_5804,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5804_cross.bbmodel
+近鉄5800系 DH04 刀剣乱舞ONLINE風 クロス サ5704,kintetsu_5800set_dh04_historic_touken_transverse_5704,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5704_cross.bbmodel
+近鉄5800系 DH04 刀剣乱舞ONLINE風 クロス モ5604,kintetsu_5800set_dh04_historic_touken_transverse_5604,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5604_cross.bbmodel
+近鉄5800系 DH04 刀剣乱舞ONLINE風 クロス サ5504,kintetsu_5800set_dh04_historic_touken_transverse_5504,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5504_cross.bbmodel
+近鉄5800系 DH04 刀剣乱舞ONLINE風 クロス モ5404,kintetsu_5800set_dh04_historic_touken_transverse_5404,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5404_cross.bbmodel
+近鉄5800系 DH04 刀剣乱舞ONLINE風 クロス ク5304,kintetsu_5800set_dh04_historic_touken_transverse_5304,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5304_cross.bbmodel
+近鉄5800系 DH01 志摩スペイン村 宣伝列車風 ロング モ5801,kintetsu_5800set_dh04_historic_spain_long_5801,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5804.bbmodel
+近鉄5800系 DH01 志摩スペイン村 宣伝列車風 ロング サ5701,kintetsu_5800set_dh04_historic_spain_long_5701,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5704.bbmodel
+近鉄5800系 DH01 志摩スペイン村 宣伝列車風 ロング モ5601,kintetsu_5800set_dh04_historic_spain_long_5601,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5604.bbmodel
+近鉄5800系 DH01 志摩スペイン村 宣伝列車風 ロング サ5501,kintetsu_5800set_dh04_historic_spain_long_5501,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5504.bbmodel
+近鉄5800系 DH01 志摩スペイン村 宣伝列車風 ロング モ5401,kintetsu_5800set_dh04_historic_spain_long_5401,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5404.bbmodel
+近鉄5800系 DH01 志摩スペイン村 宣伝列車風 ロング ク5301,kintetsu_5800set_dh04_historic_spain_long_5301,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5304.bbmodel
+近鉄5800系 DH01 志摩スペイン村 宣伝列車風 クロス モ5801,kintetsu_5800set_dh04_historic_spain_transverse_5801,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5804_cross.bbmodel
+近鉄5800系 DH01 志摩スペイン村 宣伝列車風 クロス サ5701,kintetsu_5800set_dh04_historic_spain_transverse_5701,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5704_cross.bbmodel
+近鉄5800系 DH01 志摩スペイン村 宣伝列車風 クロス モ5601,kintetsu_5800set_dh04_historic_spain_transverse_5601,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5604_cross.bbmodel
+近鉄5800系 DH01 志摩スペイン村 宣伝列車風 クロス サ5501,kintetsu_5800set_dh04_historic_spain_transverse_5501,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5504_cross.bbmodel
+近鉄5800系 DH01 志摩スペイン村 宣伝列車風 クロス モ5401,kintetsu_5800set_dh04_historic_spain_transverse_5401,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5404_cross.bbmodel
+近鉄5800系 DH01 志摩スペイン村 宣伝列車風 クロス ク5301,kintetsu_5800set_dh04_historic_spain_transverse_5301,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5304_cross.bbmodel
+近鉄5800系 DH01 帝塚山大学号 ロング モ5801,kintetsu_5800set_dh04_historic_tezukayama_long_5801,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5804.bbmodel
+近鉄5800系 DH01 帝塚山大学号 ロング サ5701,kintetsu_5800set_dh04_historic_tezukayama_long_5701,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5704.bbmodel
+近鉄5800系 DH01 帝塚山大学号 ロング モ5601,kintetsu_5800set_dh04_historic_tezukayama_long_5601,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5604.bbmodel
+近鉄5800系 DH01 帝塚山大学号 ロング サ5501,kintetsu_5800set_dh04_historic_tezukayama_long_5501,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5504.bbmodel
+近鉄5800系 DH01 帝塚山大学号 ロング モ5401,kintetsu_5800set_dh04_historic_tezukayama_long_5401,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5404.bbmodel
+近鉄5800系 DH01 帝塚山大学号 ロング ク5301,kintetsu_5800set_dh04_historic_tezukayama_long_5301,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5304.bbmodel
+近鉄5800系 DH01 帝塚山大学号 クロス モ5801,kintetsu_5800set_dh04_historic_tezukayama_transverse_5801,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5804_cross.bbmodel
+近鉄5800系 DH01 帝塚山大学号 クロス サ5701,kintetsu_5800set_dh04_historic_tezukayama_transverse_5701,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5704_cross.bbmodel
+近鉄5800系 DH01 帝塚山大学号 クロス モ5601,kintetsu_5800set_dh04_historic_tezukayama_transverse_5601,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5604_cross.bbmodel
+近鉄5800系 DH01 帝塚山大学号 クロス サ5501,kintetsu_5800set_dh04_historic_tezukayama_transverse_5501,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5504_cross.bbmodel
+近鉄5800系 DH01 帝塚山大学号 クロス モ5401,kintetsu_5800set_dh04_historic_tezukayama_transverse_5401,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5404_cross.bbmodel
+近鉄5800系 DH01 帝塚山大学号 クロス ク5301,kintetsu_5800set_dh04_historic_tezukayama_transverse_5301,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5304_cross.bbmodel
+近鉄5800系 DH02 デボ1形復刻塗装 ロング モ5802,kintetsu_5800set_dh04_historic_debo_long_5802,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5804.bbmodel
+近鉄5800系 DH02 デボ1形復刻塗装 ロング サ5702,kintetsu_5800set_dh04_historic_debo_long_5702,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5704.bbmodel
+近鉄5800系 DH02 デボ1形復刻塗装 ロング モ5602,kintetsu_5800set_dh04_historic_debo_long_5602,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5604.bbmodel
+近鉄5800系 DH02 デボ1形復刻塗装 ロング サ5502,kintetsu_5800set_dh04_historic_debo_long_5502,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5504.bbmodel
+近鉄5800系 DH02 デボ1形復刻塗装 ロング モ5402,kintetsu_5800set_dh04_historic_debo_long_5402,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5404.bbmodel
+近鉄5800系 DH02 デボ1形復刻塗装 ロング ク5302,kintetsu_5800set_dh04_historic_debo_long_5302,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5304.bbmodel
+近鉄5800系 DH02 デボ1形復刻塗装 クロス モ5802,kintetsu_5800set_dh04_historic_debo_transverse_5802,S,134,kintetsu5800:models/bogie.bbmodel,1.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5804_cross.bbmodel
+近鉄5800系 DH02 デボ1形復刻塗装 クロス サ5702,kintetsu_5800set_dh04_historic_debo_transverse_5702,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5704_cross.bbmodel
+近鉄5800系 DH02 デボ1形復刻塗装 クロス モ5602,kintetsu_5800set_dh04_historic_debo_transverse_5602,S,121,kintetsu5800:models/bogie.bbmodel,1.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5604_cross.bbmodel
+近鉄5800系 DH02 デボ1形復刻塗装 クロス サ5502,kintetsu_5800set_dh04_historic_debo_transverse_5502,S,121,kintetsu5800:models/bogie.bbmodel,0.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5504_cross.bbmodel
+近鉄5800系 DH02 デボ1形復刻塗装 クロス モ5402,kintetsu_5800set_dh04_historic_debo_transverse_5402,S,121,kintetsu5800:models/bogie.bbmodel,2.0,40,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5404_cross.bbmodel
+近鉄5800系 DH02 デボ1形復刻塗装 クロス ク5302,kintetsu_5800set_dh04_historic_debo_transverse_5302,S,134,kintetsu5800:models/bogie.bbmodel,0.0,38,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu5800sets:models/dh04_5304_cross.bbmodel
+近鉄1259系 VC66 ミジュマルトレイン風 車内LED モ1266 ロング,kintetsu_1259_vc66_historic_oshawott_cab_1,V,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1259:models/cab_a_vc66.bbmodel
+近鉄1259系 VC66 ミジュマルトレイン風 車内LED ク1366 ロング,kintetsu_1259_vc66_historic_oshawott_cab_2,V,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1259:models/cab_b_vc66.bbmodel
+近鉄1259系 VC66 ミジュマルトレイン風 車内LED モ1266 ロング 併結,kintetsu_1259_vc66_historic_oshawott_link_a,V,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1259:models/link_a_vc66.bbmodel
+近鉄1259系 VC66 ミジュマルトレイン風 車内LED ク1366 ロング 併結,kintetsu_1259_vc66_historic_oshawott_link_b,V,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1259:models/link_b_vc66.bbmodel
+近鉄1230系 VC31 A更新 LCD モ1231 ロング,kintetsu_1230_vc31_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1230:models/cab_a_vc31.bbmodel
+近鉄1230系 VC31 A更新 LCD ク1331 ロング,kintetsu_1230_vc31_cab_2,A,134,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1230:models/cab_b_vc31.bbmodel
+近鉄1230系 VC31 A更新 LCD モ1231 ロング 併結,kintetsu_1230_vc31_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1230:models/link_a_vc31.bbmodel
+近鉄1230系 VC31 A更新 LCD ク1331 ロング 併結,kintetsu_1230_vc31_link_b,A,138,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1230:models/link_b_vc31.bbmodel
+近鉄1430系 VW31 高安まなびやま モ1431 ロング,kintetsu_1430_vw31_cab_1,S,134,kintetsu1252:models/bogie.bbmodel,2.0,50,0,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1430:models/cab_a_vw31.bbmodel
+近鉄1430系 VW31 高安まなびやま ク1531 ロング,kintetsu_1430_vw31_cab_2,S,134,kintetsu1252:models/bogie.bbmodel,0.0,50,0,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1430:models/cab_b_vw31.bbmodel
+近鉄1430系 VW31 高安まなびやま モ1431 ロング 併結,kintetsu_1430_vw31_link_a,S,138,kintetsu1252:models/bogie.bbmodel,2.0,50,0,0,无显示面,kintetsu5800:rollsign_side,,kintetsu1430:models/link_a_vw31.bbmodel
+近鉄1430系 VW31 高安まなびやま ク1531 ロング 併結,kintetsu_1430_vw31_link_b,S,138,kintetsu1252:models/bogie.bbmodel,0.0,50,0,0,无显示面,kintetsu5800:rollsign_side,,kintetsu1430:models/link_b_vw31.bbmodel
+近鉄1430系 VW32 A更新 LCD モ1432 ロング,kintetsu_1430_vw32_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1430:models/cab_a_vw32.bbmodel
+近鉄1430系 VW32 A更新 LCD ク1532 ロング,kintetsu_1430_vw32_cab_2,A,136,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1430:models/cab_b_vw32.bbmodel
+近鉄1430系 VW32 A更新 LCD モ1432 ロング 併結,kintetsu_1430_vw32_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1430:models/link_a_vw32.bbmodel
+近鉄1430系 VW32 A更新 LCD ク1532 ロング 併結,kintetsu_1430_vw32_link_b,A,140,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1430:models/link_b_vw32.bbmodel
+近鉄1422系 VW22 A更新 LCD モ1422 ロング,kintetsu_1422_vw22_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1430:models/cab_a_vw32.bbmodel
+近鉄1422系 VW22 A更新 LCD ク1522 ロング,kintetsu_1422_vw22_cab_2,A,136,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1430:models/cab_b_vw32.bbmodel
+近鉄1422系 VW22 A更新 LCD モ1422 ロング 併結,kintetsu_1422_vw22_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1430:models/link_a_vw32.bbmodel
+近鉄1422系 VW22 A更新 LCD ク1522 ロング 併結,kintetsu_1422_vw22_link_b,A,140,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1430:models/link_b_vw32.bbmodel
+近鉄1422系 VW27 A更新 LCD モ1427 ロング,kintetsu_1422_vw27_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1430:models/cab_a_vw32.bbmodel
+近鉄1422系 VW27 A更新 LCD ク1527 ロング,kintetsu_1422_vw27_cab_2,A,136,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1430:models/cab_b_vw32.bbmodel
+近鉄1422系 VW27 A更新 LCD モ1427 ロング 併結,kintetsu_1422_vw27_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1430:models/link_a_vw32.bbmodel
+近鉄1422系 VW27 A更新 LCD ク1527 ロング 併結,kintetsu_1422_vw27_link_b,A,140,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1430:models/link_b_vw32.bbmodel
+近鉄1026系 VH28 標準色 モ1028 ロング,kintetsu_1026_vh28_1028,S,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_a.bbmodel
+近鉄1026系 VH28 標準色 サ1178 ロング,kintetsu_1026_vh28_1178,S,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1026系 VH28 標準色 モ1078 ロング,kintetsu_1026_vh28_1078,S,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/motor.bbmodel
+近鉄1026系 VH28 標準色 サ1198 ロング,kintetsu_1026_vh28_1198,S,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1026系 VH28 標準色 モ1098 ロング,kintetsu_1026_vh28_1098,S,121,kintetsu1620:models/bogie.bbmodel,2.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1026:models/motor_dual.bbmodel
+近鉄1026系 VH28 標準色 ク1128 ロング,kintetsu_1026_vh28_1128,S,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b.bbmodel
+近鉄1026系 VL35 A更新 LCD モ1035 ロング,kintetsu_1026_vl35_1035,A,134,kintetsu1620:models/bogie.bbmodel,1.0,50,4,0,vc60:front,vc60:side,,kintetsu1026:models/vl35_cab_1.bbmodel
+近鉄1026系 VL35 A更新 LCD サ1185 ロング,kintetsu_1026_vl35_1185,A,121,kintetsu1620:models/bogie.bbmodel,0.0,52,4,0,无显示面,vc60:side,,kintetsu1026:models/vl35_trailer.bbmodel
+近鉄1026系 VL35 A更新 LCD モ1085 ロング,kintetsu_1026_vl35_1085,A,121,kintetsu1620:models/bogie.bbmodel,1.0,52,4,0,无显示面,vc60:side,,kintetsu1026:models/vl35_trailer_m.bbmodel
+近鉄1026系 VL35 A更新 LCD ク1135 ロング,kintetsu_1026_vl35_1135,A,134,kintetsu1620:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1026:models/vl35_cab_2.bbmodel
+近鉄1026系 VH26 台湾ラッピング風 モ1026 ロング,kintetsu_1026_vh26_1026,S,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1026:models/vh26_cab_1.bbmodel
+近鉄1026系 VH26 台湾ラッピング風 サ1176 ロング,kintetsu_1026_vh26_1176,S,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1026:models/vh26_trailer.bbmodel
+近鉄1026系 VH26 台湾ラッピング風 モ1076 ロング,kintetsu_1026_vh26_1076,S,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1026:models/vh26_trailer_m.bbmodel
+近鉄1026系 VH26 台湾ラッピング風 サ1196 ロング,kintetsu_1026_vh26_1196,S,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1026:models/vh26_trailer.bbmodel
+近鉄1026系 VH26 台湾ラッピング風 モ1096 ロング,kintetsu_1026_vh26_1096,S,121,kintetsu1620:models/bogie.bbmodel,2.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1026:models/vh26_trailer_m_dual.bbmodel
+近鉄1026系 VH26 台湾ラッピング風 ク1126 ロング,kintetsu_1026_vh26_1126,S,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1026:models/vh26_cab_2.bbmodel
+近鉄1026系 VH27 ならしかトレイン風 モ1027 ロング,kintetsu_1026_vh27_1027,S,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_a.bbmodel
+近鉄1026系 VH27 ならしかトレイン風 サ1177 ロング,kintetsu_1026_vh27_1177,S,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1026系 VH27 ならしかトレイン風 モ1077 ロング,kintetsu_1026_vh27_1077,S,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/motor.bbmodel
+近鉄1026系 VH27 ならしかトレイン風 サ1197 ロング,kintetsu_1026_vh27_1197,S,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1026系 VH27 ならしかトレイン風 モ1097 ロング,kintetsu_1026_vh27_1097,S,121,kintetsu1620:models/bogie.bbmodel,2.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1026:models/motor_dual.bbmodel
+近鉄1026系 VH27 ならしかトレイン風 ク1127 ロング,kintetsu_1026_vh27_1127,S,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b.bbmodel
+近鉄1026系 VH29 ならしかトレイン風 モ1029 ロング,kintetsu_1026_vh29_1029,S,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_a.bbmodel
+近鉄1026系 VH29 ならしかトレイン風 サ1179 ロング,kintetsu_1026_vh29_1179,S,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1026系 VH29 ならしかトレイン風 モ1079 ロング,kintetsu_1026_vh29_1079,S,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/motor.bbmodel
+近鉄1026系 VH29 ならしかトレイン風 サ1199 ロング,kintetsu_1026_vh29_1199,S,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1026系 VH29 ならしかトレイン風 モ1099 ロング,kintetsu_1026_vh29_1099,S,121,kintetsu1620:models/bogie.bbmodel,2.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1026:models/motor_dual.bbmodel
+近鉄1026系 VH29 ならしかトレイン風 ク1129 ロング,kintetsu_1026_vh29_1129,S,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b.bbmodel
+近鉄1031系 VL31 モ1031 ロング,kintetsu_1031_vl31_1031,S,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_a.bbmodel
+近鉄1031系 VL31 サ1181 ロング,kintetsu_1031_vl31_1181,S,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1031系 VL31 モ1081 ロング,kintetsu_1031_vl31_1081,S,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/motor.bbmodel
+近鉄1031系 VL31 ク1131 ロング,kintetsu_1031_vl31_1131,S,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b.bbmodel
+近鉄1031系 VL32 モ1032 ロング,kintetsu_1031_vl32_1032,S,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1031:models/cab_a_single_arm.bbmodel
+近鉄1031系 VL32 サ1182 ロング,kintetsu_1031_vl32_1182,S,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1031系 VL32 モ1082 ロング,kintetsu_1031_vl32_1082,S,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,3,无显示面,kintetsu5800:rollsign_side,,kintetsu1031:models/motor_single_arm.bbmodel
+近鉄1031系 VL32 ク1132 ロング,kintetsu_1031_vl32_1132,S,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b.bbmodel
+近鉄1031系 VL33 モ1033 ロング,kintetsu_1031_vl33_1033,S,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_a.bbmodel
+近鉄1031系 VL33 サ1183 ロング,kintetsu_1031_vl33_1183,S,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1031系 VL33 モ1083 ロング,kintetsu_1031_vl33_1083,S,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/motor.bbmodel
+近鉄1031系 VL33 ク1133 ロング,kintetsu_1031_vl33_1133,S,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b.bbmodel
+近鉄1031系 VL34 モ1034 ロング,kintetsu_1031_vl34_1034,S,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_a.bbmodel
+近鉄1031系 VL34 サ1184 ロング,kintetsu_1031_vl34_1184,S,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1031系 VL34 モ1084 ロング,kintetsu_1031_vl34_1084,S,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/motor.bbmodel
+近鉄1031系 VL34 ク1134 ロング,kintetsu_1031_vl34_1134,S,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b.bbmodel
+近鉄1020系 VL21 ワンマン改造前 モ1021 ロング,kintetsu_1020_vl21_1021,V,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/cab_1.bbmodel
+近鉄1020系 VL21 ワンマン改造前 サ1171 ロング,kintetsu_1020_vl21_1171,V,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,0,无显示面,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/trailer.bbmodel
+近鉄1020系 VL21 ワンマン改造前 モ1071 ロング,kintetsu_1020_vl21_1071,V,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,0,无显示面,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/trailer_m.bbmodel
+近鉄1020系 VL21 ワンマン改造前 ク1121 ロング,kintetsu_1020_vl21_1121,V,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/cab_2.bbmodel
+近鉄1020系 VL22 ワンマン改造前 モ1022 ロング,kintetsu_1020_vl22_1022,V,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/cab_1.bbmodel
+近鉄1020系 VL22 ワンマン改造前 サ1172 ロング,kintetsu_1020_vl22_1172,V,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,0,无显示面,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/trailer.bbmodel
+近鉄1020系 VL22 ワンマン改造前 モ1072 ロング,kintetsu_1020_vl22_1072,V,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,0,无显示面,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/trailer_m.bbmodel
+近鉄1020系 VL22 ワンマン改造前 ク1122 ロング,kintetsu_1020_vl22_1122,V,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/cab_2.bbmodel
+近鉄1020系 VL23 ワンマン改造前 モ1023 ロング,kintetsu_1020_vl23_1023,V,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/cab_1.bbmodel
+近鉄1020系 VL23 ワンマン改造前 サ1173 ロング,kintetsu_1020_vl23_1173,V,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,0,无显示面,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/trailer.bbmodel
+近鉄1020系 VL23 ワンマン改造前 モ1073 ロング,kintetsu_1020_vl23_1073,V,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,0,无显示面,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/trailer_m.bbmodel
+近鉄1020系 VL23 ワンマン改造前 ク1123 ロング,kintetsu_1020_vl23_1123,V,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/cab_2.bbmodel
+近鉄1020系 VL24 ワンマン改造前 モ1024 ロング,kintetsu_1020_vl24_1024,V,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/cab_1.bbmodel
+近鉄1020系 VL24 ワンマン改造前 サ1174 ロング,kintetsu_1020_vl24_1174,V,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,0,无显示面,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/trailer.bbmodel
+近鉄1020系 VL24 ワンマン改造前 モ1074 ロング,kintetsu_1020_vl24_1074,V,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,0,无显示面,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/trailer_m.bbmodel
+近鉄1020系 VL24 ワンマン改造前 ク1124 ロング,kintetsu_1020_vl24_1124,V,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/cab_2.bbmodel
+近鉄1020系 VL25 ワンマン改造前 モ1025 ロング,kintetsu_1020_vl25_1025,V,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/cab_1.bbmodel
+近鉄1020系 VL25 ワンマン改造前 サ1175 ロング,kintetsu_1020_vl25_1175,V,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,0,无显示面,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/trailer.bbmodel
+近鉄1020系 VL25 ワンマン改造前 モ1075 ロング,kintetsu_1020_vl25_1075,V,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,0,无显示面,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/trailer_m.bbmodel
+近鉄1020系 VL25 ワンマン改造前 ク1125 ロング,kintetsu_1020_vl25_1125,V,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,0,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,next_station_led,kintetsu1020:models/cab_2.bbmodel
+近鉄1021系 VL21 ワンマン改造後 モ1021 ロング,kintetsu_1021_vl21_1021,V,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_a.bbmodel
+近鉄1021系 VL21 ワンマン改造後 サ1171 ロング,kintetsu_1021_vl21_1171,V,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1021系 VL21 ワンマン改造後 モ1071 ロング,kintetsu_1021_vl21_1071,V,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/motor.bbmodel
+近鉄1021系 VL21 ワンマン改造後 ク1121 ロング,kintetsu_1021_vl21_1121,V,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b.bbmodel
+近鉄1021系 VL22 ワンマン改造後 モ1022 ロング,kintetsu_1021_vl22_1022,V,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_a.bbmodel
+近鉄1021系 VL22 ワンマン改造後 サ1172 ロング,kintetsu_1021_vl22_1172,V,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1021系 VL22 ワンマン改造後 モ1072 ロング,kintetsu_1021_vl22_1072,V,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/motor.bbmodel
+近鉄1021系 VL22 ワンマン改造後 ク1122 ロング,kintetsu_1021_vl22_1122,V,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b.bbmodel
+近鉄1021系 VL23 ワンマン改造後 モ1023 ロング,kintetsu_1021_vl23_1023,V,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_a.bbmodel
+近鉄1021系 VL23 ワンマン改造後 サ1173 ロング,kintetsu_1021_vl23_1173,V,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1021系 VL23 ワンマン改造後 モ1073 ロング,kintetsu_1021_vl23_1073,V,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/motor.bbmodel
+近鉄1021系 VL23 ワンマン改造後 ク1123 ロング,kintetsu_1021_vl23_1123,V,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b.bbmodel
+近鉄1021系 VL24 ワンマン改造後 モ1024 ロング,kintetsu_1021_vl24_1024,V,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_a.bbmodel
+近鉄1021系 VL24 ワンマン改造後 サ1174 ロング,kintetsu_1021_vl24_1174,V,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1021系 VL24 ワンマン改造後 モ1074 ロング,kintetsu_1021_vl24_1074,V,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/motor.bbmodel
+近鉄1021系 VL24 ワンマン改造後 ク1124 ロング,kintetsu_1021_vl24_1124,V,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b.bbmodel
+近鉄1021系 VL25 ワンマン改造後 モ1025 ロング,kintetsu_1021_vl25_1025,V,134,kintetsu1620:models/bogie.bbmodel,1.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_a.bbmodel
+近鉄1021系 VL25 ワンマン改造後 サ1175 ロング,kintetsu_1021_vl25_1175,V,121,kintetsu1620:models/bogie.bbmodel,0.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/trailer.bbmodel
+近鉄1021系 VL25 ワンマン改造後 モ1075 ロング,kintetsu_1021_vl25_1075,V,121,kintetsu1620:models/bogie.bbmodel,1.0,52,0,4,无显示面,kintetsu5800:rollsign_side,,kintetsu1620:models/motor.bbmodel
+近鉄1021系 VL25 ワンマン改造後 ク1125 ロング,kintetsu_1021_vl25_1125,V,134,kintetsu1620:models/bogie.bbmodel,0.0,50,0,4,kintetsu5800:rollsign_front,kintetsu5800:rollsign_side,,kintetsu1620:models/cab_b.bbmodel
+近鉄1435系 VW35 A更新 LCD モ1435 ロング,kintetsu_1435_vw35_cab_1,A,134,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,vc60:front,vc60:side,,kintetsu1430:models/cab_a_vw32.bbmodel
+近鉄1435系 VW35 A更新 LCD ク1535 ロング,kintetsu_1435_vw35_cab_2,A,136,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,vc60:front,vc60:side,,kintetsu1430:models/cab_b_vw32.bbmodel
+近鉄1435系 VW35 A更新 LCD モ1435 ロング 併結,kintetsu_1435_vw35_link_a,A,138,kintetsu1252:models/bogie.bbmodel,2.0,50,4,0,无显示面,vc60:side,,kintetsu1430:models/link_a_vw32.bbmodel
+近鉄1435系 VW35 A更新 LCD ク1535 ロング 併結,kintetsu_1435_vw35_link_b,A,140,kintetsu1252:models/bogie.bbmodel,0.0,50,4,0,无显示面,vc60:side,,kintetsu1430:models/link_b_vw32.bbmodel

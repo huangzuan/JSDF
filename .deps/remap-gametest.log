@@ -1,0 +1,20 @@
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dsun.jnu.encoding=UTF-8
+Starting a Gradle Daemon, 1 busy and 2 incompatible Daemons could not be reused, use --status for details
+
+> Configure project :
+Fabric Loom: 1.15.5
+
+> Task :cleanVolumeMetadata
+> Task :compileJava UP-TO-DATE
+> Task :processResources
+> Task :classes
+> Task :compileGameTestJava UP-TO-DATE
+> Task :processGameTestResources
+> Task :gameTestClasses
+> Task :gameTestJar
+> Task :processIncludeJars UP-TO-DATE
+> Task :remapGameTestJar
+
+BUILD SUCCESSFUL in 44s
+8 actionable tasks: 5 executed, 3 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.2.1/userguide/configuration_cache_enabling.html

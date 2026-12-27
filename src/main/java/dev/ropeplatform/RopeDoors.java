@@ -25,6 +25,43 @@ import java.util.Map;
 public final class RopeDoors implements ModInitializer {
     public static final String ID = "mtr_rope_platform_doors";
     static final Logger LOG = LoggerFactory.getLogger("JSDF");
+    static final DepartureBoard BOARD = Registry.register(Registries.BLOCK, id("departure_board"), new DepartureBoard());
+    static final DepartureBoard RIGHT_BOARD = Registry.register(Registries.BLOCK, id("departure_board_right"), new DepartureBoard());
+    static final net.minecraft.item.BlockItem RIGHT_BOARD_ITEM = Registry.register(Registries.ITEM, id("departure_board_right"),
+            new net.minecraft.item.BlockItem(RIGHT_BOARD, new net.minecraft.item.Item.Settings()));
+    static final DepartureBoard LIMITED_BOARD = Registry.register(Registries.BLOCK, id("limited_board"), new DepartureBoard());
+    static final DepartureBoard LIMITED_RIGHT_BOARD = Registry.register(Registries.BLOCK, id("limited_board_right"), new DepartureBoard());
+    static final net.minecraft.item.BlockItem LIMITED_BOARD_ITEM = Registry.register(Registries.ITEM, id("limited_board"),
+            new net.minecraft.item.BlockItem(LIMITED_BOARD, new net.minecraft.item.Item.Settings()));
+    static final net.minecraft.item.BlockItem LIMITED_RIGHT_BOARD_ITEM = Registry.register(Registries.ITEM, id("limited_board_right"),
+            new net.minecraft.item.BlockItem(LIMITED_RIGHT_BOARD, new net.minecraft.item.Item.Settings()));
+    static final DepartureBoard DOUBLE_BOARD = Registry.register(Registries.BLOCK, id("double_board"), new DepartureBoard());
+    static final DepartureBoard DOUBLE_RIGHT_BOARD = Registry.register(Registries.BLOCK, id("double_board_right"), new DepartureBoard());
+    static final net.minecraft.item.BlockItem DOUBLE_BOARD_ITEM = Registry.register(Registries.ITEM, id("double_board"),
+            new net.minecraft.item.BlockItem(DOUBLE_BOARD, new net.minecraft.item.Item.Settings()));
+    static final net.minecraft.item.BlockItem DOUBLE_RIGHT_BOARD_ITEM = Registry.register(Registries.ITEM, id("double_board_right"),
+            new net.minecraft.item.BlockItem(DOUBLE_RIGHT_BOARD, new net.minecraft.item.Item.Settings()));
+    static final Block BOARD_POLE = Registry.register(Registries.BLOCK, id("board_pole"),
+            new Block(AbstractBlock.Settings.create().strength(2).nonOpaque().sounds(BlockSoundGroup.METAL)) {
+                @Override
+                public net.minecraft.util.shape.VoxelShape getOutlineShape(BlockState state, net.minecraft.world.BlockView world,
+                        net.minecraft.util.math.BlockPos pos, net.minecraft.block.ShapeContext context) {
+                    return createCuboidShape(6, 0, 6, 10, 16, 10);
+                }
+            });
+    static final net.minecraft.item.BlockItem BOARD_POLE_ITEM = Registry.register(Registries.ITEM, id("board_pole"),
+            new net.minecraft.item.BlockItem(BOARD_POLE, new net.minecraft.item.Item.Settings()));
+    static final DepartureBoard TRACK_BOARD = Registry.register(Registries.BLOCK, id("track_board"), new DepartureBoard());
+    static final net.minecraft.item.BlockItem TRACK_BOARD_ITEM = Registry.register(Registries.ITEM, id("track_board"),
+            new net.minecraft.item.BlockItem(TRACK_BOARD, new net.minecraft.item.Item.Settings()));
+    static final DepartureBoard WIDE_BOARD = Registry.register(Registries.BLOCK, id("wide_board"), new DepartureBoard());
+    static final net.minecraft.item.BlockItem WIDE_BOARD_ITEM = Registry.register(Registries.ITEM, id("wide_board"),
+            new net.minecraft.item.BlockItem(WIDE_BOARD, new net.minecraft.item.Item.Settings()));
+    static final BlockEntityType<DepartureBoard.Entity> BOARD_DATA = Registry.register(Registries.BLOCK_ENTITY_TYPE,
+            id("departure_board"), BlockEntityType.Builder.create(DepartureBoard.Entity::new, BOARD, RIGHT_BOARD, LIMITED_BOARD, LIMITED_RIGHT_BOARD,
+                    DOUBLE_BOARD, DOUBLE_RIGHT_BOARD, TRACK_BOARD, WIDE_BOARD).build(null));
+    static final net.minecraft.item.BlockItem BOARD_ITEM = Registry.register(Registries.ITEM, id("departure_board"),
+            new net.minecraft.item.BlockItem(BOARD, new net.minecraft.item.Item.Settings()));
     static final RopeConnector CONNECTOR = Registry.register(Registries.ITEM, id("rope_connector"), new RopeConnector());
     public static final DoorBlock POST = block("post", DoorBlock.Kind.POST);
     public static final DoorBlock END = block("end_post", DoorBlock.Kind.END);
@@ -77,6 +114,7 @@ public final class RopeDoors implements ModInitializer {
 
 @Override
 public void onInitialize() {
+    BoardSettings.register();
     long started = System.nanoTime();
 
     var loader = FabricLoader.getInstance();
@@ -150,6 +188,13 @@ public void onInitialize() {
                                     TsuruhashiDoorItem.Layout.LEFT_2)))
                     .entries((context, entries) -> {
                         entries.add(CONNECTOR);
+                        entries.add(BOARD_ITEM);
+                        entries.add(RIGHT_BOARD_ITEM);
+                        entries.add(DOUBLE_BOARD_ITEM);
+                        entries.add(DOUBLE_RIGHT_BOARD_ITEM);
+                        entries.add(TRACK_BOARD_ITEM);
+                        entries.add(WIDE_BOARD_ITEM);
+                        entries.add(BOARD_POLE_ITEM);
                         Accent.ITEMS.stream()
                                 .filter(item ->
                                         item.getBlock() != TSURUHASHI

@@ -204,5 +204,14 @@
   "item.mtr_rope_platform_doors.rope_connector.cancelled": "已取消选择",
   "item.mtr_rope_platform_doors.rope_connector.linked": "已连接",
   "item.mtr_rope_platform_doors.rope_connector.removed": "已断开",
-  "item.mtr_rope_platform_doors.rope_connector.failed": "请检查立柱方向、间距和障碍物"
+  "item.mtr_rope_platform_doors.rope_connector.failed": "请检查立柱方向、间距和障碍物",
+  "block.mtr_rope_platform_doors.departure_board": "单面站台发车显示屏（左）",
+  "block.mtr_rope_platform_doors.departure_board_right": "单面站台发车显示屏（右）",
+  "block.mtr_rope_platform_doors.limited_board": "特急专用发车显示屏（左）",
+  "block.mtr_rope_platform_doors.limited_board_right": "特急专用发车显示屏（右）",
+  "block.mtr_rope_platform_doors.double_board": "双面站台发车显示屏（左）",
+  "block.mtr_rope_platform_doors.double_board_right": "双面站台发车显示屏（右）",
+  "block.mtr_rope_platform_doors.track_board": "站台发车显示屏（逐班站台号）",
+  "block.mtr_rope_platform_doors.board_pole": "发车屏支撑柱",
+  "block.mtr_rope_platform_doors.wide_board": "大阪上本町 · 横向液晶发车显示屏"
 }

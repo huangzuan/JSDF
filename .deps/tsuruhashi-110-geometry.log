@@ -1,0 +1,9 @@
+tsuruhashi_gate validated every 1% of travel and complete nesting
+tsuruhashi_gate_plain validated every 1% of travel and complete nesting
+tsuruhashi_door validated every 1% of travel and complete nesting
+tsuruhashi_door_left_1 validated every 1% of travel and complete nesting
+tsuruhashi_door_right_1 validated every 1% of travel and complete nesting
+tsuruhashi_door_left_2 validated every 1% of travel and complete nesting
+tsuruhashi_door_right_2 validated every 1% of travel and complete nesting
+All moving parts clear the receiving cabinet throughout travel.
+Runtime frame matches the editable Blockbench model.

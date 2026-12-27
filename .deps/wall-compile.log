@@ -1,0 +1,26 @@
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dsun.jnu.encoding=UTF-8
+
+> Configure project :
+Fabric Loom: 1.15.5
+
+> Task :cleanVolumeMetadata
+
+> Task :compileJava
+Note: /Volumes/DATA/mtr_rope_platform_doors/src/main/java/dev/ropeplatform/FixedPanelBlock.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+
+> Task :compileGameTestJava
+Note: /Volumes/DATA/mtr_rope_platform_doors/src/gameTest/java/dev/ropeplatform/DoorGameTests.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processGameTestResources UP-TO-DATE
+> Task :gameTestClasses
+
+[Incubating] Problems report is available at: file:///Volumes/DATA/mtr_rope_platform_doors/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 5s
+5 actionable tasks: 4 executed, 1 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.2.1/userguide/configuration_cache_enabling.html

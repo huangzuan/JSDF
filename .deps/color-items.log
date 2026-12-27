@@ -1,0 +1,51 @@
+Picked up JAVA_TOOL_OPTIONS: -Dfile.encoding=UTF-8 -Dsun.jnu.encoding=UTF-8
+
+> Configure project :
+Fabric Loom: 1.15.5
+
+> Task :cleanVolumeMetadata
+
+> Task :compileJava
+/Volumes/DATA/mtr_rope_platform_doors/src/main/java/dev/ropeplatform/DoorBlock.java:75: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/Volumes/DATA/mtr_rope_platform_doors/src/main/java/dev/ropeplatform/DoorBlock.java:79: error: incompatible types: BlockView cannot be converted to WorldView
+        return super.getPickStack(world, pos, state);
+                                  ^
+/Volumes/DATA/mtr_rope_platform_doors/src/main/java/dev/ropeplatform/FixedPanelBlock.java:39: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+3 errors
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///Volumes/DATA/mtr_rope_platform_doors/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  Note: Recompile with -Xlint:deprecation for details.
+  /Volumes/DATA/mtr_rope_platform_doors/src/main/java/dev/ropeplatform/DoorBlock.java:79: error: incompatible types: BlockView cannot be converted to WorldView
+          return super.getPickStack(world, pos, state);
+                                    ^
+  Note: Some input files use or override a deprecated API.
+  /Volumes/DATA/mtr_rope_platform_doors/src/main/java/dev/ropeplatform/DoorBlock.java:75: error: method does not override or implement a method from a supertype
+      @Override
+      ^
+  /Volumes/DATA/mtr_rope_platform_doors/src/main/java/dev/ropeplatform/FixedPanelBlock.java:39: error: method does not override or implement a method from a supertype
+      @Override
+      ^
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  3 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (powered by Develocity).
+
+BUILD FAILED in 6s
+2 actionable tasks: 2 executed

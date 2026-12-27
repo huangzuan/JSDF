@@ -204,5 +204,14 @@
   "item.mtr_rope_platform_doors.rope_connector.cancelled": "選択解除",
   "item.mtr_rope_platform_doors.rope_connector.linked": "接続しました",
   "item.mtr_rope_platform_doors.rope_connector.removed": "接続を解除しました",
-  "item.mtr_rope_platform_doors.rope_connector.failed": "柱の向き、距離、障害物を確認してください"
+  "item.mtr_rope_platform_doors.rope_connector.failed": "柱の向き、距離、障害物を確認してください",
+  "block.mtr_rope_platform_doors.departure_board": "片面発車案内表示器（左）",
+  "block.mtr_rope_platform_doors.departure_board_right": "片面発車案内表示器（右）",
+  "block.mtr_rope_platform_doors.limited_board": "特急専用発車案内表示器（左）",
+  "block.mtr_rope_platform_doors.limited_board_right": "特急専用発車案内表示器（右）",
+  "block.mtr_rope_platform_doors.double_board": "両面発車案内表示器（左）",
+  "block.mtr_rope_platform_doors.double_board_right": "両面発車案内表示器（右）",
+  "block.mtr_rope_platform_doors.track_board": "発車案内表示器（のりば別）",
+  "block.mtr_rope_platform_doors.board_pole": "発車案内表示器の支柱",
+  "block.mtr_rope_platform_doors.wide_board": "大阪上本町 · 横長液晶発車案内表示器"
 }

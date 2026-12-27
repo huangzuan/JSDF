@@ -147,7 +147,7 @@ public final class Vc60Texture {
         }
         if(!running || routeId == 0)route="";
         if (panels != null) {
-            String service = Vc60Board.serviceTag(route);
+            String service = Vc60Board.trainServiceTag(route);
             if (dest.equals("回送")) service = "not";
             Identifier texture = DirectionSigns.select(vehicle, panels, service, route, dest, side, rollsign);
             if (texture != null) return texture;

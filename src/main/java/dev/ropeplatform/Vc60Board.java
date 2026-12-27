@@ -169,9 +169,18 @@ public final class Vc60Board {
     }
     // Only a single, explicitly quoted tag in the hidden route note is valid.
     public static String serviceCode(String route) {
-        String tag = serviceTag(route);
+        String tag = trainServiceTag(route);
         for (Service service : SERVICES) if (service.code.equals(tag)) return tag;
         return "";
+    }
+
+    static String trainServiceTag(String route) {
+        String tag = serviceTag(route);
+        return switch (tag) {
+            case "kaiun" -> "exp";
+            case "sakura" -> "rapidexp";
+            default -> tag;
+        };
     }
 
     static String serviceTag(String route) {
@@ -200,8 +209,12 @@ public final class Vc60Board {
     }
 
     public static String serviceName(String route) {
+        return serviceName(route, false);
+    }
+
+    static String serviceName(String route, boolean english) {
         String code=serviceCode(route);
-        for(Service service:SERVICES)if(service.code.equals(code))return service.jp;
+        for(Service service:SERVICES)if(service.code.equals(code))return english ? service.en : service.jp;
         return "";
     }
 
