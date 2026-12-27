@@ -185,6 +185,11 @@ group_names = {
 }
 for locale, (post, end) in labels.items():
     translations = {f"itemGroup.{mod}.station_facilities": group_names[locale]}
+    for style in ("apg", "psd"):
+        for width in (3, 4):
+            title = {"zh_cn": "原版站台门", "zh_tw": "原版月台門", "zh_hk": "原版月台門",
+                     "ja_jp": "ホームドア", "en_us": "Platform Door"}[locale]
+            translations[f"item.{mod}.wide_{style}_{width}"] = f"{title} {style.upper()} · {width} " + ("格" if locale.startswith("zh") else "m")
     entries = [("post", post), ("end_post", end), ("fixed_panel", panel_labels[locale]),
                ("wall_post", wall_post_labels[locale])]
     entries.extend((f"glass_gate_{w}", gate_labels[locale].format(w)) for w in (3, 4))
@@ -257,6 +262,22 @@ write(resources / "data" / mod / "loot_tables/blocks/glass_leaf.json", {
         ],
     }],
 })
+
+for style in ("apg", "psd"):
+    name = "wide_" + style
+    write(assets / f"blockstates/{name}.json", {"variants": {"": {"model": f"{mod}:block/span_cell"}}})
+    texture = "apg_door_bottom_left" if style == "apg" else "psd_door_bottom_left_1"
+    for width in (3, 4):
+        write(assets / f"models/item/{name}_{width}.json", {
+            "parent": "minecraft:item/generated", "textures": {"layer0": f"mtr:block/{texture}"}})
+    write(resources / f"data/{mod}/loot_tables/blocks/{name}.json", {
+        "type": "minecraft:block", "pools": [{"rolls": 1, "entries": [
+            {"type": "minecraft:item", "name": f"{mod}:{name}_{width}", "conditions": [
+                {"condition": "minecraft:block_state_property", "block": f"{mod}:{name}",
+                 "properties": {"wide": str(width == 4).lower()}}]} for width in (3, 4)],
+            "conditions": [{"condition": "minecraft:survives_explosion"},
+                {"condition": "minecraft:block_state_property", "block": f"{mod}:{name}",
+                 "properties": {"half": "lower", "leaf_index": "0"}}]}]})
 
 preview = []
 outliner = []

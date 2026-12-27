@@ -11,7 +11,7 @@ import org.mtr.mod.block.BlockPSDAPGDoorBase;
 
 import java.util.List;
 
-final class GlassLeaf extends BlockAPGDoor {
+class GlassLeaf extends BlockAPGDoor {
     static final IntegerProperty INDEX = IntegerProperty.of("leaf_index", 0, 3);
     static final BooleanProperty WIDE = BooleanProperty.of("wide");
     static final BooleanProperty TSURUHASHI = BooleanProperty.of("tsuruhashi");
@@ -55,7 +55,7 @@ final class GlassLeaf extends BlockAPGDoor {
 
     static boolean matches(net.minecraft.block.BlockState state, Direction facing, int width, int index,
                            boolean tsuruhashi, boolean separate, Layout layout) {
-        return state.isOf(RopeDoors.LEAF) && state.get(FACING.data) == facing
+        return state.getBlock() instanceof GlassLeaf && state.get(FACING.data) == facing
                 && width(state) == width && state.get(INDEX.data) == index
                 && state.get(LAYOUT.data) == layout
                 && state.get(TSURUHASHI.data) == tsuruhashi && state.get(SEPARATE.data) == separate;
@@ -78,7 +78,7 @@ final class GlassLeaf extends BlockAPGDoor {
                     && other.data.get(GlassGate.PART) == (next < 0 ? 1 : 2)
                     && other.data.get(DoorBlock.FACING) == facing;
         } else {
-            valid = matches(other.data, facing, width, next, tsuruhashi, separate, state.data.get(LAYOUT.data));
+            valid = other.data.isOf(this) && other.data.get(HALF.data) == state.data.get(HALF.data) && matches(other.data, facing, width, next, tsuruhashi, separate, state.data.get(LAYOUT.data));
         }
         return valid ? state : new BlockState(Blocks.AIR.getDefaultState());
     }
@@ -95,9 +95,14 @@ final class GlassLeaf extends BlockAPGDoor {
             for (int i = 0; i < width; i++) {
                 var cell = origin.offset(right, i);
                 var part = world.data.getBlockState(cell);
-                if (matches(part, facing, width, i, state.data.get(TSURUHASHI.data),
+                if (part.isOf(this) && matches(part, facing, width, i, state.data.get(TSURUHASHI.data),
                         state.data.get(SEPARATE.data), state.data.get(LAYOUT.data))) {
                     world.data.setBlockState(cell, part.with(UNLOCKED.data, unlocked));
+                    if (this instanceof NativeDoor) {
+                        var other = cell.offset(state.data.get(HALF.data) == DoubleBlockHalf.UPPER ? Direction.DOWN : Direction.UP);
+                        var opposite = world.data.getBlockState(other);
+                        if (opposite.isOf(this)) world.data.setBlockState(other, opposite.with(UNLOCKED.data, unlocked));
+                    }
                 }
             }
         });
@@ -130,6 +135,12 @@ final class GlassLeaf extends BlockAPGDoor {
     @Override
     public VoxelShape getOutlineShape2(BlockState state, BlockView view, BlockPos pos, ShapeContext context) {
         boolean x = state.data.get(FACING.data).getAxis() == Direction.Axis.Z;
+        if (this instanceof NativeDoor door) {
+            boolean upper = state.data.get(HALF.data) == DoubleBlockHalf.UPPER;
+            double height = upper && !door.fullHeight ? 8 : 16;
+            return new VoxelShape(x ? createCuboidShape(0, 0, 6, 16, height, 10)
+                    : createCuboidShape(6, 0, 0, 10, height, 16));
+        }
         return new VoxelShape(x ? createCuboidShape(0, 0, 7, 16, 21, 9) : createCuboidShape(7, 0, 0, 9, 21, 16));
     }
 
@@ -151,17 +162,19 @@ final class GlassLeaf extends BlockAPGDoor {
         double left = layout.retractsLeft ? Math.min(1, covered - index) : 0;
         double right = layout.retractsRight ? Math.max(0, width - covered - index) : 1;
         Direction axis = state.data.get(FACING.data).rotateYClockwise();
-        var first = left > 0 ? barrier(axis, 0, left) : net.minecraft.util.shape.VoxelShapes.empty();
-        var second = right < 1 ? barrier(axis, right, 1) : net.minecraft.util.shape.VoxelShapes.empty();
+        double height = this instanceof NativeDoor door
+                ? (state.data.get(HALF.data) == DoubleBlockHalf.UPPER && !door.fullHeight ? 8 : 16) : 21;
+        var first = left > 0 ? barrier(axis, 0, left, height) : net.minecraft.util.shape.VoxelShapes.empty();
+        var second = right < 1 ? barrier(axis, right, 1, height) : net.minecraft.util.shape.VoxelShapes.empty();
         return new VoxelShape(net.minecraft.util.shape.VoxelShapes.union(first, second));
     }
 
-    private static net.minecraft.util.shape.VoxelShape barrier(Direction axis, double from, double to) {
+    private static net.minecraft.util.shape.VoxelShape barrier(Direction axis, double from, double to, double height) {
         boolean positive = axis.getDirection() == Direction.AxisDirection.POSITIVE;
         double low = 16 * (positive ? from : 1-to);
         double high = 16 * (positive ? to : 1-from);
-        return axis.getAxis() == Direction.Axis.X ? createCuboidShape(low, 0, 6.4, high, 21, 9.6)
-                : createCuboidShape(6.4, 0, low, 9.6, 21, high);
+        return axis.getAxis() == Direction.Axis.X ? createCuboidShape(low, 0, 6.4, high, height, 9.6)
+                : createCuboidShape(6.4, 0, low, 9.6, height, high);
     }
 
     @Override
@@ -190,9 +203,13 @@ final class GlassLeaf extends BlockAPGDoor {
         private Entity controller() {
             var state = getCachedState();
             int index = state.get(INDEX.data);
-            if (index == 0 || getWorld() == null) return this;
+            if (getWorld() == null) return this;
+            boolean upper = state.get(HALF.data) == DoubleBlockHalf.UPPER;
+            if (index == 0 && !upper) return this;
             var origin = getPos().offset(state.get(FACING.data).rotateYCounterclockwise(), index);
+            if (upper) origin = origin.down();
             if (getWorld().getBlockEntity(origin) instanceof Entity entity
+                    && entity.getCachedState().isOf(state.getBlock())
                     && matches(entity.getCachedState(), state.get(FACING.data), width(state), 0,
                                state.get(TSURUHASHI.data), state.get(SEPARATE.data), state.get(LAYOUT.data))) return entity;
             return this;

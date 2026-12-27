@@ -150,7 +150,6 @@ public final class DoorNetwork extends PersistentState {
                 List<BlockPos> queued = List.copyOf(retryPosts);
                 retryPosts.clear();
                 for (BlockPos post : queued) if (isLoaded(world, post)) refreshWall(world, post);
-                for (BlockPos post : queued) if (isLoaded(world, post)) connect(world, post);
             }
             var dimension = world.getRegistryKey().getValue();
             if (!spans.isEmpty() || !wideGates.isEmpty()) {
@@ -233,37 +232,45 @@ public final class DoorNetwork extends PersistentState {
                 column.with(DoorBlock.WALL_SIDE, side), Block.NOTIFY_LISTENERS);
     }
 
-    private void connect(ServerWorld world, BlockPos start) {
-        BlockState state = world.getBlockState(start);
-        if (!isPost(state)) return;
-        Direction facing = state.get(DoorBlock.FACING);
-        boolean terminal = state.isOf(RopeDoors.END);
-        for (Direction direction : new Direction[]{positive(facing), positive(facing).getOpposite()}) {
-            Set<Span> connected = ends.getOrDefault(start, Set.of());
-            if (direction == DoorBlock.wallDirection(state) || (terminal && !connected.isEmpty()) || occupied(connected, start, direction)) continue;
-            for (int i = 1; i <= RopeDoors.maxSpan; i++) {
-                BlockPos pos = start.offset(direction, i);
-                if (!isLoaded(world, pos)) break;
-                BlockState target = world.getBlockState(pos);
-                if (isPost(target)) {
-                    Set<Span> targetEnds = ends.getOrDefault(pos, Set.of());
-                    if (posts.contains(pos) && target.get(DoorBlock.FACING) == facing
-                            && direction.getOpposite() != DoorBlock.wallDirection(target)
-                            && (!target.isOf(RopeDoors.END) || targetEnds.isEmpty())
-                            && !occupied(targetEnds, pos, direction.getOpposite())) {
-                        BlockPos first = direction == positive(facing) ? start : pos;
-                        Span span = new Span(first, facing, i);
-                        span.firstShift = DoorBlock.offset(world.getBlockState(span.first), span.direction);
-                        span.lastShift = DoorBlock.offset(world.getBlockState(span.last), span.direction);
-                        addSpan(world, span);
-                    }
-                    break;
-                }
-                boolean free = true;
-                for (int y = 0; y < DoorDimensions.CLEARANCE; y++) free &= clear(world, pos.up(y));
-                if (!free) break;
+    boolean link(ServerWorld world, BlockPos start, BlockPos target, boolean disconnect) {
+        if (!posts.contains(start) || !posts.contains(target) || !isLoaded(world, start)
+                || !isLoaded(world, target) || !isPost(world.getBlockState(start))
+                || !isPost(world.getBlockState(target))) return false;
+        for (Span span : ends.getOrDefault(start, Set.of())) {
+            if (!span.first.equals(target) && !span.last.equals(target)) continue;
+            if (disconnect) removeSpan(world, span);
+            return true;
+        }
+        if (disconnect) return false;
+        BlockState source = world.getBlockState(start);
+        BlockState destination = world.getBlockState(target);
+        Direction facing = source.get(DoorBlock.FACING);
+        if (destination.get(DoorBlock.FACING) != facing) return false;
+        int length = start.getManhattanDistance(target);
+        if (length < 1 || length > RopeDoors.maxSpan) return false;
+        Direction direction = positive(facing);
+        if (!start.offset(direction, length).equals(target)) direction = direction.getOpposite();
+        if (!start.offset(direction, length).equals(target)
+                || !available(start, source, direction) || !available(target, destination, direction.getOpposite())) return false;
+        for (int i = 1; i < length; i++) {
+            BlockPos pos = start.offset(direction, i);
+            if (!isLoaded(world, pos)) return false;
+            for (int y = 0; y < DoorDimensions.CLEARANCE; y++) {
+                if (!clear(world, pos.up(y))) return false;
             }
         }
+        Span span = new Span(direction == positive(facing) ? start : target, facing, length);
+        span.firstShift = DoorBlock.offset(world.getBlockState(span.first), span.direction);
+        span.lastShift = DoorBlock.offset(world.getBlockState(span.last), span.direction);
+        addSpan(world, span);
+        return true;
+    }
+
+    private boolean available(BlockPos post, BlockState state, Direction direction) {
+        Set<Span> connected = ends.getOrDefault(post, Set.of());
+        return direction != DoorBlock.wallDirection(state)
+                && (!state.isOf(RopeDoors.END) || connected.isEmpty())
+                && !occupied(connected, post, direction);
     }
 
     private static boolean clear(ServerWorld world, BlockPos cell) {

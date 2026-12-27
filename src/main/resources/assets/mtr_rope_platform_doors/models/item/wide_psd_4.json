@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mtr:block/psd_door_bottom_left_1"
+  }
+}

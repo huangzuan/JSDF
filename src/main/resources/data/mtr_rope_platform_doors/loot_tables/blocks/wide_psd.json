@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mtr_rope_platform_doors:wide_psd_3",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "mtr_rope_platform_doors:wide_psd",
+              "properties": {
+                "wide": "false"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mtr_rope_platform_doors:wide_psd_4",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "mtr_rope_platform_doors:wide_psd",
+              "properties": {
+                "wide": "true"
+              }
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        },
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "mtr_rope_platform_doors:wide_psd",
+          "properties": {
+            "half": "lower",
+            "leaf_index": "0"
+          }
+        }
+      ]
+    }
+  ]
+}

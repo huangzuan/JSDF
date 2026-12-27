@@ -1,5 +1,9 @@
 {
   "itemGroup.mtr_rope_platform_doors.station_facilities": "日本の駅の装飾設備",
+  "item.mtr_rope_platform_doors.wide_apg_3": "ホームドア APG · 3 m",
+  "item.mtr_rope_platform_doors.wide_apg_4": "ホームドア APG · 4 m",
+  "item.mtr_rope_platform_doors.wide_psd_3": "ホームドア PSD · 3 m",
+  "item.mtr_rope_platform_doors.wide_psd_4": "ホームドア PSD · 4 m",
   "item.mtr_rope_platform_doors.tsuruhashi_door": "ホーム柵 鶴橋(3m)・扉",
   "item.mtr_rope_platform_doors.tsuruhashi_door_left_1": "ホーム柵 鶴橋(1m)・左開き",
   "item.mtr_rope_platform_doors.tsuruhashi_door_right_1": "ホーム柵 鶴橋(1m)・右開き",
@@ -194,5 +198,11 @@
   "item.mtr_rope_platform_doors.glass_door_left_1": "ホーム柵(大阪環状線,タイプ1,1m,左開き)",
   "item.mtr_rope_platform_doors.glass_door_right_1": "ホーム柵(大阪環状線,タイプ1,1m,右開き)",
   "item.mtr_rope_platform_doors.glass_door_left_2": "ホーム柵(大阪環状線,タイプ1,2m,左開き)",
-  "item.mtr_rope_platform_doors.glass_door_right_2": "ホーム柵(大阪環状線,タイプ1,2m,右開き)"
+  "item.mtr_rope_platform_doors.glass_door_right_2": "ホーム柵(大阪環状線,タイプ1,2m,右開き)",
+  "item.mtr_rope_platform_doors.rope_connector": "ロープ連結器",
+  "item.mtr_rope_platform_doors.rope_connector.selected": "%s を選択。別の柱を右クリックで接続、スニークで解除",
+  "item.mtr_rope_platform_doors.rope_connector.cancelled": "選択解除",
+  "item.mtr_rope_platform_doors.rope_connector.linked": "接続しました",
+  "item.mtr_rope_platform_doors.rope_connector.removed": "接続を解除しました",
+  "item.mtr_rope_platform_doors.rope_connector.failed": "柱の向き、距離、障害物を確認してください"
 }

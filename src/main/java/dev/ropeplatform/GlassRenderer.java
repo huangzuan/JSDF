@@ -8,6 +8,8 @@ import net.minecraft.client.util.math.MatrixStack;
 import net.minecraft.util.math.RotationAxis;
 
 final class GlassRenderer implements BlockEntityRenderer<GlassLeaf.Entity> {
+    private final WideDoorModel apg = new WideDoorModel(false);
+    private final WideDoorModel psd = new WideDoorModel(true);
     private static final RenderLayer PAINT = RenderLayer.getEntitySolid(RopeDoors.id("textures/entity/paint.png"));
     private static final RenderLayer GLASS = RenderLayer.getEntityTranslucent(RopeDoors.id("textures/entity/paint.png"));
     private static final double TSURUHASHI_TRACK_OFFSET = .042;
@@ -104,6 +106,13 @@ final class GlassRenderer implements BlockEntityRenderer<GlassLeaf.Entity> {
     public void render(GlassLeaf.Entity entity, float delta, MatrixStack matrices, VertexConsumerProvider buffers,
                        int light, int overlay) {
         var state = entity.getCachedState();
+        if (state.getBlock() instanceof NativeDoor door) {
+            if (state.get(GlassLeaf.INDEX.data) == 0
+                    && state.get(GlassLeaf.HALF.data) == org.mtr.mod.block.IBlock.DoubleBlockHalf.LOWER) {
+                (door.fullHeight ? psd : apg).render(entity, delta, matrices, buffers, light, overlay);
+            }
+            return;
+        }
         if (state.get(GlassLeaf.INDEX.data) != 0
                 || state.get(GlassLeaf.HALF.data) != org.mtr.mod.block.IBlock.DoubleBlockHalf.LOWER) return;
         if (state.get(GlassLeaf.TSURUHASHI.data)) {

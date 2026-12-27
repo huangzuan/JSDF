@@ -104,34 +104,33 @@ public final class RopeClient implements ClientModInitializer {
                 matrices.pop();
 
                 int terminals = entity.terminals(side);
-                if ((terminals & 1) != 0) drawShoe(matrices, buffers, entity.start(side), -1, bottom, top, light, overlay);
-                if ((terminals & 2) != 0) drawShoe(matrices, buffers, entity.end(side), 1, bottom, top, light, overlay);
+                if ((terminals & 1) != 0) drawShoe(matrices, buffers, entity.start(side), bottom, top, light, overlay);
+                if ((terminals & 2) != 0) drawShoe(matrices, buffers, entity.end(side), bottom, top, light, overlay);
             }
 
             matrices.pop();
         }
 
-        private void drawShoe(MatrixStack matrices, VertexConsumerProvider buffers, float x, int inward,
+        private void drawShoe(MatrixStack matrices, VertexConsumerProvider buffers, float x,
                               float bottom, float top,
                               int light, int overlay) {
             matrices.push();
 
             // Each half of a shared cabinet has an independent telescoping rail.
-            float housing = 22.5F / 16;
+            float housing = 21.775F / 16;
 
             if (top > housing) {
                 matrices.push();
-                matrices.translate(x + inward * 0.8F / 16, housing, 0);
+                matrices.translate(x, housing, 0);
 
-                // Mast: 23.5 px when fully extended.
-                matrices.scale(1, (top - housing) * (23.5F / 22.05F), 1);
+                // The guide extends half a pixel above the top cable at full lift.
+                matrices.scale(1, top - housing + 0.5F / 16, 1);
 
                 mast.render(matrices, buffers.getBuffer(MAST_MATERIAL), light, overlay);
                 matrices.pop();
             }
 
             // Carriage: 0.4 px margin on each end.
-            // Closed: 16.8 px. Fully open: 5.8 px.
             float margin = 0.4F / 16;
 
             matrices.translate(x, bottom - margin, 0);

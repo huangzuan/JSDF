@@ -12,6 +12,7 @@ import org.mtr.mod.render.QueuedRenderLayer;
 import org.mtr.mod.render.StoredMatrixTransformations;
 import org.slf4j.LoggerFactory;
 
+import java.util.concurrent.CompletableFuture;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -22,7 +23,7 @@ public final class PosterLibrary implements SimpleSynchronousResourceReloadListe
     private record Layout(String model, String properties) {}
     record Board(float x, float y, float z, float width, float height, int yaw, int slot) {}
     private static final Map<String, Layout> vehicles = new HashMap<>();
-    private static final Map<Layout, List<Board>> layouts = new HashMap<>();
+    private static final Map<Layout, CompletableFuture<List<Board>>> layouts = new HashMap<>();
     private static final List<org.mtr.mapping.holder.Identifier> library = new ArrayList<>();
     private static final List<org.mtr.mapping.holder.Identifier> deer = new ArrayList<>();
     private static final java.util.Set<String> failures = new java.util.HashSet<>();
@@ -37,6 +38,7 @@ public final class PosterLibrary implements SimpleSynchronousResourceReloadListe
     public void reload(ResourceManager manager) {
         resources = manager;
         failures.clear();
+        layouts.values().forEach(task -> task.cancel(false));
         layouts.clear();
         vehicles.clear();
         library.clear();
@@ -80,7 +82,7 @@ public final class PosterLibrary implements SimpleSynchronousResourceReloadListe
         LoggerFactory.getLogger("JSDF").info("     ╰─● POSTERS │ 普通广告 {} 张 · 鹿列车 {} 张", library.size(), deer.size());
     }
 
-    private static List<Board> load(Layout layout) {
+    private static List<Board> load(ResourceManager resources, Layout layout) {
         var boards = new ArrayList<Board>();
         try (var model = resources.getResource(new Identifier(layout.model)).orElseThrow().getReader();
              var props = resources.getResource(new Identifier(layout.properties)).orElseThrow().getReader()) {
@@ -112,7 +114,10 @@ public final class PosterLibrary implements SimpleSynchronousResourceReloadListe
 
     static List<Board> boards(String car) {
         var layout = vehicles.get(car);
-        return layout == null ? List.of() : layouts.computeIfAbsent(layout, PosterLibrary::load);
+        if (layout == null) return List.of();
+        ResourceManager manager = resources;
+        return layouts.computeIfAbsent(layout, key -> CompletableFuture.supplyAsync(
+                () -> load(manager, key), net.minecraft.util.Util.getMainWorkerExecutor())).getNow(List.of());
     }
 
     static org.mtr.mapping.holder.Identifier artwork(String car, int seed, int slot) {

@@ -1,5 +1,9 @@
 {
   "itemGroup.mtr_rope_platform_doors.station_facilities": "日式車站裝飾設施",
+  "item.mtr_rope_platform_doors.wide_apg_3": "原版月台門 APG · 3 格",
+  "item.mtr_rope_platform_doors.wide_apg_4": "原版月台門 APG · 4 格",
+  "item.mtr_rope_platform_doors.wide_psd_3": "原版月台門 PSD · 3 格",
+  "item.mtr_rope_platform_doors.wide_psd_4": "原版月台門 PSD · 4 格",
   "item.mtr_rope_platform_doors.tsuruhashi_door": "月台門 鶴橋(3格)· 門體",
   "item.mtr_rope_platform_doors.tsuruhashi_door_left_1": "月台門 鶴橋(1格)· 左開",
   "item.mtr_rope_platform_doors.tsuruhashi_door_right_1": "月台門 鶴橋(1格)· 右開",
@@ -194,5 +198,11 @@
   "item.mtr_rope_platform_doors.glass_door_left_1": "月台門(大阪環狀線,種類1,1格,左開)",
   "item.mtr_rope_platform_doors.glass_door_right_1": "月台門(大阪環狀線,種類1,1格,右開)",
   "item.mtr_rope_platform_doors.glass_door_left_2": "月台門(大阪環狀線,種類1,2格,左開)",
-  "item.mtr_rope_platform_doors.glass_door_right_2": "月台門(大阪環狀線,種類1,2格,右開)"
+  "item.mtr_rope_platform_doors.glass_door_right_2": "月台門(大阪環狀線,種類1,2格,右開)",
+  "item.mtr_rope_platform_doors.rope_connector": "繩門連接器",
+  "item.mtr_rope_platform_doors.rope_connector.selected": "已選取 %s，右擊另一根立柱連接，潛行右擊斷開",
+  "item.mtr_rope_platform_doors.rope_connector.cancelled": "已取消選取",
+  "item.mtr_rope_platform_doors.rope_connector.linked": "已連接",
+  "item.mtr_rope_platform_doors.rope_connector.removed": "已斷開",
+  "item.mtr_rope_platform_doors.rope_connector.failed": "請檢查立柱方向、間距和障礙物"
 }

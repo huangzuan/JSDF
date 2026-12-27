@@ -1,5 +1,9 @@
 {
   "itemGroup.mtr_rope_platform_doors.station_facilities": "Japanese Station Decorations",
+  "item.mtr_rope_platform_doors.wide_apg_3": "Platform Door APG · 3 m",
+  "item.mtr_rope_platform_doors.wide_apg_4": "Platform Door APG · 4 m",
+  "item.mtr_rope_platform_doors.wide_psd_3": "Platform Door PSD · 3 m",
+  "item.mtr_rope_platform_doors.wide_psd_4": "Platform Door PSD · 4 m",
   "item.mtr_rope_platform_doors.tsuruhashi_door": "Tsuruhashi Platform Gate (3 m) · Door",
   "item.mtr_rope_platform_doors.tsuruhashi_door_left_1": "Tsuruhashi Platform Gate (1 m) · Opens Left",
   "item.mtr_rope_platform_doors.tsuruhashi_door_right_1": "Tsuruhashi Platform Gate (1 m) · Opens Right",
@@ -194,5 +198,11 @@
   "item.mtr_rope_platform_doors.glass_door_left_1": "Platform Gate(Osaka Loop Line,Type 1,1 m,Opens Left)",
   "item.mtr_rope_platform_doors.glass_door_right_1": "Platform Gate(Osaka Loop Line,Type 1,1 m,Opens Right)",
   "item.mtr_rope_platform_doors.glass_door_left_2": "Platform Gate(Osaka Loop Line,Type 1,2 m,Opens Left)",
-  "item.mtr_rope_platform_doors.glass_door_right_2": "Platform Gate(Osaka Loop Line,Type 1,2 m,Opens Right)"
+  "item.mtr_rope_platform_doors.glass_door_right_2": "Platform Gate(Osaka Loop Line,Type 1,2 m,Opens Right)",
+  "item.mtr_rope_platform_doors.rope_connector": "Rope connector",
+  "item.mtr_rope_platform_doors.rope_connector.selected": "Selected %s. Click another post to connect, sneak-click to disconnect.",
+  "item.mtr_rope_platform_doors.rope_connector.cancelled": "Selection cleared",
+  "item.mtr_rope_platform_doors.rope_connector.linked": "Connected",
+  "item.mtr_rope_platform_doors.rope_connector.removed": "Disconnected",
+  "item.mtr_rope_platform_doors.rope_connector.failed": "Check alignment, distance and obstructions"
 }

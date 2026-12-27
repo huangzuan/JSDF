@@ -1,5 +1,9 @@
 {
   "itemGroup.mtr_rope_platform_doors.station_facilities": "日式车站装饰设施",
+  "item.mtr_rope_platform_doors.wide_apg_3": "原版站台门 APG · 3 格",
+  "item.mtr_rope_platform_doors.wide_apg_4": "原版站台门 APG · 4 格",
+  "item.mtr_rope_platform_doors.wide_psd_3": "原版站台门 PSD · 3 格",
+  "item.mtr_rope_platform_doors.wide_psd_4": "原版站台门 PSD · 4 格",
   "item.mtr_rope_platform_doors.tsuruhashi_door": "站台门 鹤桥(3格)· 门体",
   "item.mtr_rope_platform_doors.tsuruhashi_door_left_1": "站台门 鹤桥(1格)· 左开",
   "item.mtr_rope_platform_doors.tsuruhashi_door_right_1": "站台门 鹤桥(1格)· 右开",
@@ -194,5 +198,11 @@
   "item.mtr_rope_platform_doors.glass_door_left_1": "站台门(大阪环状线,种类1,1格,左开)",
   "item.mtr_rope_platform_doors.glass_door_right_1": "站台门(大阪环状线,种类1,1格,右开)",
   "item.mtr_rope_platform_doors.glass_door_left_2": "站台门(大阪环状线,种类1,2格,左开)",
-  "item.mtr_rope_platform_doors.glass_door_right_2": "站台门(大阪环状线,种类1,2格,右开)"
+  "item.mtr_rope_platform_doors.glass_door_right_2": "站台门(大阪环状线,种类1,2格,右开)",
+  "item.mtr_rope_platform_doors.rope_connector": "绳门连接器",
+  "item.mtr_rope_platform_doors.rope_connector.selected": "已选中 %s，右击另一根立柱连接，潜行右击断开",
+  "item.mtr_rope_platform_doors.rope_connector.cancelled": "已取消选择",
+  "item.mtr_rope_platform_doors.rope_connector.linked": "已连接",
+  "item.mtr_rope_platform_doors.rope_connector.removed": "已断开",
+  "item.mtr_rope_platform_doors.rope_connector.failed": "请检查立柱方向、间距和障碍物"
 }

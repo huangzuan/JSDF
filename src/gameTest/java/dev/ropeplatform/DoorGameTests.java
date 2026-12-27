@@ -27,6 +27,65 @@ import org.mtr.libraries.it.unimi.dsi.fastutil.objects.ObjectObjectImmutablePair
 import java.util.EnumMap;
 
 public final class DoorGameTests implements FabricGameTest {
+    @GameTest(templateName = EMPTY_STRUCTURE, tickLimit = 90)
+    public void manualConnector(TestContext test) {
+        var world = test.getWorld();
+        var first = test.getAbsolutePos(new BlockPos(0, 24, 0));
+        var last = first.east(4);
+        post(world, first, Direction.NORTH);
+        post(world, last, Direction.NORTH);
+        var network = DoorNetwork.get(world);
+        test.runAtTick(3, () -> {
+            test.assertTrue(world.isAir(first.east()), "Posts linked automatically");
+            test.assertTrue(network.link(world, last, first, false), "Reverse connection failed");
+            test.assertTrue(barrier(world, first.east()), "Missing rope");
+            test.assertTrue(network.link(world, first, last, true), "Disconnect failed");
+        });
+        test.runAtTick(6, () -> {
+            test.assertTrue(world.isAir(first.east()), "Disconnected span returned");
+            test.assertTrue(network.link(world, first, last, false), "Manual reconnection failed");
+            test.complete();
+        });
+    }
+
+    @GameTest(templateName = EMPTY_STRUCTURE, tickLimit = 90)
+    public void nativeWideDoors(TestContext test) {
+        var world = test.getWorld();
+        var player = test.createMockCreativePlayer();
+        int index = 0;
+        for (var kit : RopeDoors.NATIVE_KITS) {
+            int width = 3 + index % 2;
+            for (int rotation = 0; rotation < 4; rotation++) {
+                player.setYaw(rotation * 90);
+                var start = test.getAbsolutePos(new BlockPos(1, 130 + index * 12 + rotation * 3, 1));
+                var hit = new BlockHitResult(Vec3d.ofCenter(start), Direction.UP, start, false);
+                var context = new ItemPlacementContext(player, Hand.MAIN_HAND, new ItemStack(kit), hit);
+                test.assertTrue(kit.place(context).isAccepted(), "Native kit placement failed");
+                var right = world.getBlockState(start).get(GlassLeaf.FACING.data).rotateYClockwise();
+                for (int i = 0; i < width; i++) {
+                    var pos = start.offset(right, i);
+                    for (var cell : new BlockPos[]{pos, pos.up()}) {
+                        var state = world.getBlockState(cell);
+                        test.assertTrue(state.isOf(kit.getBlock()) && GlassLeaf.width(state) == width,
+                                "Wrong native door cell");
+                        test.assertTrue(state.getBlock().getPickStack(world, cell, state).isOf(kit), "Wrong kit");
+                    }
+                }
+                var probe = (GlassLeaf.Entity) world.getBlockEntity(start.offset(right, 1));
+                probe.setDoorValue(.75);
+                var end = (GlassLeaf.Entity) world.getBlockEntity(start.offset(right, width-1).up());
+                test.assertTrue(end.getDoorValue() == .75, "Upper leaf not linked");
+                world.breakBlock(start.offset(right, 1).up(), false);
+                for (int i = 0; i < width; i++) {
+                    var pos = start.offset(right, i);
+                    test.assertTrue(world.isAir(pos) && world.isAir(pos.up()), "Native door left fragments");
+                }
+            }
+            index++;
+        }
+        test.complete();
+    }
+
     @GameTest(templateName = EMPTY_STRUCTURE, tickLimit = 100)
     public void wallConnectionLifecycle(TestContext test) {
         var world = test.getWorld();
@@ -143,6 +202,10 @@ public final class DoorGameTests implements FabricGameTest {
         BlockPos start = test.getAbsolutePos(new BlockPos(0, 30, 0));
         int[] positions = {0, 1, 4, 10, 20, 36};
         for (int x : positions) post(world, start.east(x), Direction.NORTH);
+        var network = DoorNetwork.get(world);
+        for (int i = 1; i < positions.length; i++) {
+            network.link(world, start.east(positions[i - 1]), start.east(positions[i]), false);
+        }
         BlockPos protectedBlock = start.east(5).up(4);
         world.setBlockState(protectedBlock, Blocks.STONE.getDefaultState());
         BlockPos blocked = start.south(4);
@@ -153,11 +216,13 @@ public final class DoorGameTests implements FabricGameTest {
         crossChunk = new BlockPos((crossChunk.getX() & ~15) + 15, crossChunk.getY(), crossChunk.getZ());
         post(world, crossChunk, Direction.NORTH);
         post(world, crossChunk.east(3), Direction.NORTH);
+        network.link(world, crossChunk, crossChunk.east(3), false);
         BlockPos boundary = crossChunk.east();
         BlockPos endpoint = start.south(8);
         post(world, endpoint.west(3), Direction.SOUTH);
         world.setBlockState(endpoint, RopeDoors.END.getDefaultState().with(DoorBlock.FACING, Direction.SOUTH));
         post(world, endpoint.east(3), Direction.SOUTH);
+        network.link(world, endpoint, endpoint.east(3), false);
 
         test.runAtTick(4, () -> {
             for (int x = 0; x <= 36; x++) {
@@ -178,7 +243,8 @@ public final class DoorGameTests implements FabricGameTest {
             test.assertFalse(barrier(world, start.east(15)), "Fully open span still collides");
             test.assertTrue(barrier(world, start.east(20)), "Shared pillar lost collision");
             test.assertTrue(barrier(world, start.east(25)), "Uncovered span opened");
-            test.assertTrue(barrier(world, blocked.east()), "Clearing obstruction did not connect");
+            test.assertTrue(world.isAir(blocked.east()), "Unexpected automatic connection");
+            network.link(world, blocked, blocked.east(3), false);
             DoorNetwork.get(world).offer(java.util.List.of(new TrainDoors.Car(start.getX() + 15.5, start.getY(),
                     start.getZ() - 2, 1, 0, 5, 1.4)), 0.5F);
         });
@@ -187,7 +253,8 @@ public final class DoorGameTests implements FabricGameTest {
             world.breakBlock(start.east(10), false);
         });
         test.runAtTick(8, () -> {
-            test.assertTrue(barrier(world, start.east(10)), "Expected adjacent spans to reconnect at 16 m");
+            test.assertTrue(world.isAir(start.east(10)), "Unexpected automatic reconnection");
+            network.link(world, start.east(4), start.east(20), false);
             test.assertTrue(world.getBlockState(protectedBlock).isOf(Blocks.STONE), "Foreign block removed");
             world.breakBlock(start.east(36).up(), false);
         });
@@ -213,6 +280,10 @@ public final class DoorGameTests implements FabricGameTest {
         for (int z = 0; z <= 160; z += 10) {
             post(world, second.south(z), Direction.EAST);
             if (z <= 120) post(world, first.south(z), Direction.WEST);
+            if (z > 0) {
+                DoorNetwork.get(world).link(world, second.south(z - 10), second.south(z), false);
+                if (z <= 120) DoorNetwork.get(world).link(world, first.south(z - 10), first.south(z), false);
+            }
         }
         test.runAtTick(4, () -> {
             for (int z = 0; z <= 160; z++) {
@@ -256,6 +327,7 @@ public final class DoorGameTests implements FabricGameTest {
         BlockPos base = test.getAbsolutePos(new BlockPos(0, 50, 0));
         post(world, base, Direction.WEST);
         post(world, base.south(13), Direction.WEST);
+        DoorNetwork.get(world).link(world, base, base.south(13), false);
         var id = world.getRegistryKey().getValue();
         String dimension = id.getNamespace() + "/" + id.getPath();
         Vehicle local = new StoppedTrain(base.west(3));
@@ -311,6 +383,7 @@ public final class DoorGameTests implements FabricGameTest {
         }
         post(world, base, Direction.NORTH);
         post(world, base.east(3), Direction.NORTH);
+        DoorNetwork.get(world).link(world, base, base.east(3), false);
         test.runAtTick(3, () -> DoorNetwork.get(world).offer(java.util.List.of(new TrainDoors.Car(
                 base.getX() + 1.5, base.getY(), base.getZ() - 2.5, 1, 0, 10, 1)), 1));
         test.runAtTick(4, () -> {
