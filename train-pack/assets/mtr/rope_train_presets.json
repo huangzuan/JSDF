@@ -3534,6 +3534,412 @@
       "shape": "DOUBLE",
       "label": "",
       "order": 98
+    },
+    "kintetsu_5200_vx05_cab_a": {
+      "prefix": "kintetsu_5200_vx05",
+      "type": "cab_1",
+      "shape": "FRONT",
+      "label": "",
+      "order": 0
+    },
+    "kintetsu_5200_vx05_motor": {
+      "prefix": "kintetsu_5200_vx05",
+      "type": "trailer",
+      "shape": "TRAILER",
+      "label": "2",
+      "order": 1
+    },
+    "kintetsu_5200_vx05_trailer": {
+      "prefix": "kintetsu_5200_vx05",
+      "type": "trailer",
+      "shape": "TRAILER",
+      "label": "3",
+      "order": 2
+    },
+    "kintetsu_5200_vx05_cab_b": {
+      "prefix": "kintetsu_5200_vx05",
+      "type": "cab_2",
+      "shape": "REAR",
+      "label": "",
+      "order": 99
+    },
+    "kintetsu_5200_vx05_link_a": {
+      "prefix": "kintetsu_5200_vx05",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_5200_vx05_link_b": {
+      "prefix": "kintetsu_5200_vx05",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_1437_vw45_cab_1": {
+      "prefix": "kintetsu_1437_vw45",
+      "type": "cab_1",
+      "shape": "FRONT",
+      "label": "",
+      "order": 0
+    },
+    "kintetsu_1437_vw45_cab_2": {
+      "prefix": "kintetsu_1437_vw45",
+      "type": "cab_2",
+      "shape": "REAR",
+      "label": "",
+      "order": 99
+    },
+    "kintetsu_1437_vw45_link_a": {
+      "prefix": "kintetsu_1437_vw45",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_1437_vw45_link_b": {
+      "prefix": "kintetsu_1437_vw45",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_1220_vc21_cab_1": {
+      "prefix": "kintetsu_1220_vc21",
+      "type": "cab_1",
+      "shape": "FRONT",
+      "label": "",
+      "order": 0
+    },
+    "kintetsu_1220_vc21_cab_2": {
+      "prefix": "kintetsu_1220_vc21",
+      "type": "cab_2",
+      "shape": "REAR",
+      "label": "",
+      "order": 99
+    },
+    "kintetsu_1220_vc21_link_a": {
+      "prefix": "kintetsu_1220_vc21",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_1220_vc21_link_b": {
+      "prefix": "kintetsu_1220_vc21",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_1220_vc22_cab_1": {
+      "prefix": "kintetsu_1220_vc22",
+      "type": "cab_1",
+      "shape": "FRONT",
+      "label": "",
+      "order": 0
+    },
+    "kintetsu_1220_vc22_cab_2": {
+      "prefix": "kintetsu_1220_vc22",
+      "type": "cab_2",
+      "shape": "REAR",
+      "label": "",
+      "order": 99
+    },
+    "kintetsu_1220_vc22_link_a": {
+      "prefix": "kintetsu_1220_vc22",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_1220_vc22_link_b": {
+      "prefix": "kintetsu_1220_vc22",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_1220_vc23_cab_1": {
+      "prefix": "kintetsu_1220_vc23",
+      "type": "cab_1",
+      "shape": "FRONT",
+      "label": "",
+      "order": 0
+    },
+    "kintetsu_1220_vc23_cab_2": {
+      "prefix": "kintetsu_1220_vc23",
+      "type": "cab_2",
+      "shape": "REAR",
+      "label": "",
+      "order": 99
+    },
+    "kintetsu_1220_vc23_link_a": {
+      "prefix": "kintetsu_1220_vc23",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_1220_vc23_link_b": {
+      "prefix": "kintetsu_1220_vc23",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_6620_mt21_cab_1": {
+      "prefix": "kintetsu_6620_mt21",
+      "type": "cab_1",
+      "shape": "FRONT",
+      "label": "",
+      "order": 0
+    },
+    "kintetsu_6620_mt21_trailer": {
+      "prefix": "kintetsu_6620_mt21",
+      "type": "trailer",
+      "shape": "TRAILER",
+      "label": "2",
+      "order": 1
+    },
+    "kintetsu_6620_mt21_trailer_m": {
+      "prefix": "kintetsu_6620_mt21",
+      "type": "trailer",
+      "shape": "TRAILER",
+      "label": "3",
+      "order": 2
+    },
+    "kintetsu_6620_mt21_cab_2": {
+      "prefix": "kintetsu_6620_mt21",
+      "type": "cab_2",
+      "shape": "REAR",
+      "label": "",
+      "order": 99
+    },
+    "kintetsu_6620_mt21_cab_1_joined_a": {
+      "prefix": "kintetsu_6620_mt21",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_6620_mt21_cab_2_joined_b": {
+      "prefix": "kintetsu_6620_mt21",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_6620_mt22_cab_1": {
+      "prefix": "kintetsu_6620_mt22",
+      "type": "cab_1",
+      "shape": "FRONT",
+      "label": "",
+      "order": 0
+    },
+    "kintetsu_6620_mt22_trailer": {
+      "prefix": "kintetsu_6620_mt22",
+      "type": "trailer",
+      "shape": "TRAILER",
+      "label": "2",
+      "order": 1
+    },
+    "kintetsu_6620_mt22_trailer_m": {
+      "prefix": "kintetsu_6620_mt22",
+      "type": "trailer",
+      "shape": "TRAILER",
+      "label": "3",
+      "order": 2
+    },
+    "kintetsu_6620_mt22_cab_2": {
+      "prefix": "kintetsu_6620_mt22",
+      "type": "cab_2",
+      "shape": "REAR",
+      "label": "",
+      "order": 99
+    },
+    "kintetsu_6620_mt22_cab_1_joined_a": {
+      "prefix": "kintetsu_6620_mt22",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_6620_mt22_cab_2_joined_b": {
+      "prefix": "kintetsu_6620_mt22",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_6620_mt23_cab_1": {
+      "prefix": "kintetsu_6620_mt23",
+      "type": "cab_1",
+      "shape": "FRONT",
+      "label": "",
+      "order": 0
+    },
+    "kintetsu_6620_mt23_trailer": {
+      "prefix": "kintetsu_6620_mt23",
+      "type": "trailer",
+      "shape": "TRAILER",
+      "label": "2",
+      "order": 1
+    },
+    "kintetsu_6620_mt23_trailer_m": {
+      "prefix": "kintetsu_6620_mt23",
+      "type": "trailer",
+      "shape": "TRAILER",
+      "label": "3",
+      "order": 2
+    },
+    "kintetsu_6620_mt23_cab_2": {
+      "prefix": "kintetsu_6620_mt23",
+      "type": "cab_2",
+      "shape": "REAR",
+      "label": "",
+      "order": 99
+    },
+    "kintetsu_6620_mt23_cab_1_joined_a": {
+      "prefix": "kintetsu_6620_mt23",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_6620_mt23_cab_2_joined_b": {
+      "prefix": "kintetsu_6620_mt23",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_6620_mt24_cab_1": {
+      "prefix": "kintetsu_6620_mt24",
+      "type": "cab_1",
+      "shape": "FRONT",
+      "label": "",
+      "order": 0
+    },
+    "kintetsu_6620_mt24_trailer": {
+      "prefix": "kintetsu_6620_mt24",
+      "type": "trailer",
+      "shape": "TRAILER",
+      "label": "2",
+      "order": 1
+    },
+    "kintetsu_6620_mt24_trailer_m": {
+      "prefix": "kintetsu_6620_mt24",
+      "type": "trailer",
+      "shape": "TRAILER",
+      "label": "3",
+      "order": 2
+    },
+    "kintetsu_6620_mt24_cab_2": {
+      "prefix": "kintetsu_6620_mt24",
+      "type": "cab_2",
+      "shape": "REAR",
+      "label": "",
+      "order": 99
+    },
+    "kintetsu_6620_mt24_cab_1_joined_a": {
+      "prefix": "kintetsu_6620_mt24",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_6620_mt24_cab_2_joined_b": {
+      "prefix": "kintetsu_6620_mt24",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_6620_mt26_cab_1": {
+      "prefix": "kintetsu_6620_mt26",
+      "type": "cab_1",
+      "shape": "FRONT",
+      "label": "",
+      "order": 0
+    },
+    "kintetsu_6620_mt26_trailer": {
+      "prefix": "kintetsu_6620_mt26",
+      "type": "trailer",
+      "shape": "TRAILER",
+      "label": "2",
+      "order": 1
+    },
+    "kintetsu_6620_mt26_trailer_m": {
+      "prefix": "kintetsu_6620_mt26",
+      "type": "trailer",
+      "shape": "TRAILER",
+      "label": "3",
+      "order": 2
+    },
+    "kintetsu_6620_mt26_cab_2": {
+      "prefix": "kintetsu_6620_mt26",
+      "type": "cab_2",
+      "shape": "REAR",
+      "label": "",
+      "order": 99
+    },
+    "kintetsu_6620_mt26_cab_1_joined_a": {
+      "prefix": "kintetsu_6620_mt26",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_6620_mt26_cab_2_joined_b": {
+      "prefix": "kintetsu_6620_mt26",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_6620_mt27_cab_1": {
+      "prefix": "kintetsu_6620_mt27",
+      "type": "cab_1",
+      "shape": "FRONT",
+      "label": "",
+      "order": 0
+    },
+    "kintetsu_6620_mt27_trailer": {
+      "prefix": "kintetsu_6620_mt27",
+      "type": "trailer",
+      "shape": "TRAILER",
+      "label": "2",
+      "order": 1
+    },
+    "kintetsu_6620_mt27_trailer_m": {
+      "prefix": "kintetsu_6620_mt27",
+      "type": "trailer",
+      "shape": "TRAILER",
+      "label": "3",
+      "order": 2
+    },
+    "kintetsu_6620_mt27_cab_2": {
+      "prefix": "kintetsu_6620_mt27",
+      "type": "cab_2",
+      "shape": "REAR",
+      "label": "",
+      "order": 99
+    },
+    "kintetsu_6620_mt27_cab_1_joined_a": {
+      "prefix": "kintetsu_6620_mt27",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
+    },
+    "kintetsu_6620_mt27_cab_2_joined_b": {
+      "prefix": "kintetsu_6620_mt27",
+      "type": "cab_3",
+      "shape": "DOUBLE",
+      "label": "",
+      "order": 98
     }
   },
   "train_formations": [
@@ -5307,6 +5713,205 @@
         {
           "id": "kintetsu_1026_vh29_1129",
           "whitelisted_cars": "6"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_5200_vx05",
+      "items": [
+        {
+          "id": "kintetsu_5200_vx05_cab_a",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_5200_vx05_motor",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_5200_vx05_trailer",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_5200_vx05_cab_b",
+          "whitelisted_cars": "4"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1437_vw45",
+      "items": [
+        {
+          "id": "kintetsu_1437_vw45_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1437_vw45_cab_2",
+          "whitelisted_cars": "2"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1220_vc21",
+      "items": [
+        {
+          "id": "kintetsu_1220_vc21_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1220_vc21_cab_2",
+          "whitelisted_cars": "2"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1220_vc22",
+      "items": [
+        {
+          "id": "kintetsu_1220_vc22_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1220_vc22_cab_2",
+          "whitelisted_cars": "2"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1220_vc23",
+      "items": [
+        {
+          "id": "kintetsu_1220_vc23_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1220_vc23_cab_2",
+          "whitelisted_cars": "2"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt21",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt21_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt21_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt21_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt21_cab_2",
+          "whitelisted_cars": "4"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt22",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt22_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt22_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt22_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt22_cab_2",
+          "whitelisted_cars": "4"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt23",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt23_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt23_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt23_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt23_cab_2",
+          "whitelisted_cars": "4"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt24",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt24_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt24_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt24_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt24_cab_2",
+          "whitelisted_cars": "4"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt26",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt26_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt26_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt26_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt26_cab_2",
+          "whitelisted_cars": "4"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt27",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt27_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt27_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt27_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt27_cab_2",
+          "whitelisted_cars": "4"
         }
       ]
     },
@@ -12786,6 +13391,845 @@
         {
           "id": "kintetsu_1252_ve58_cab_2",
           "whitelisted_cars": "8"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_5200_vx05_4x4_coupled",
+      "items": [
+        {
+          "id": "kintetsu_5200_vx05_cab_a",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_5200_vx05_motor",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_5200_vx05_trailer",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_5200_vx05_link_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_5200_vx05_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_5200_vx05_motor",
+          "whitelisted_cars": "6"
+        },
+        {
+          "id": "kintetsu_5200_vx05_trailer",
+          "whitelisted_cars": "7"
+        },
+        {
+          "id": "kintetsu_5200_vx05_cab_b",
+          "whitelisted_cars": "8"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_5200_vx05_4x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_5200_vx05_cab_a",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_5200_vx05_motor",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_5200_vx05_trailer",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_5200_vx05_link_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1252_ve58_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1252_ve58_cab_2",
+          "whitelisted_cars": "6"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1437_vw45_2x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_1437_vw45_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1437_vw45_link_b",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_1437_vw45_link_a",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_1437_vw45_cab_2",
+          "whitelisted_cars": "4"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1437_vw45_2x2x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_1437_vw45_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1437_vw45_link_b",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_1437_vw45_link_a",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_1437_vw45_link_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1437_vw45_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1437_vw45_cab_2",
+          "whitelisted_cars": "6"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1437_vw45_2x2x2x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_1437_vw45_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1437_vw45_link_b",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_1437_vw45_link_a",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_1437_vw45_link_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1437_vw45_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1437_vw45_link_b",
+          "whitelisted_cars": "6"
+        },
+        {
+          "id": "kintetsu_1437_vw45_link_a",
+          "whitelisted_cars": "7"
+        },
+        {
+          "id": "kintetsu_1437_vw45_cab_2",
+          "whitelisted_cars": "8"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1220_vc21_2x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_1220_vc21_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1220_vc21_link_b",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_1220_vc21_link_a",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_1220_vc21_cab_2",
+          "whitelisted_cars": "4"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1220_vc21_2x2x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_1220_vc21_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1220_vc21_link_b",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_1220_vc21_link_a",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_1220_vc21_link_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1220_vc21_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1220_vc21_cab_2",
+          "whitelisted_cars": "6"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1220_vc21_2x2x2x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_1220_vc21_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1220_vc21_link_b",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_1220_vc21_link_a",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_1220_vc21_link_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1220_vc21_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1220_vc21_link_b",
+          "whitelisted_cars": "6"
+        },
+        {
+          "id": "kintetsu_1220_vc21_link_a",
+          "whitelisted_cars": "7"
+        },
+        {
+          "id": "kintetsu_1220_vc21_cab_2",
+          "whitelisted_cars": "8"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1220_vc21_VC21xVC22xVC23_coupled",
+      "items": [
+        {
+          "id": "kintetsu_1220_vc21_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1220_vc21_link_b",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_1220_vc22_link_a",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_1220_vc22_link_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1220_vc23_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1220_vc23_cab_2",
+          "whitelisted_cars": "6"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1220_vc22_2x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_1220_vc22_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1220_vc22_link_b",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_1220_vc22_link_a",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_1220_vc22_cab_2",
+          "whitelisted_cars": "4"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1220_vc22_2x2x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_1220_vc22_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1220_vc22_link_b",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_1220_vc22_link_a",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_1220_vc22_link_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1220_vc22_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1220_vc22_cab_2",
+          "whitelisted_cars": "6"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1220_vc22_2x2x2x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_1220_vc22_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1220_vc22_link_b",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_1220_vc22_link_a",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_1220_vc22_link_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1220_vc22_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1220_vc22_link_b",
+          "whitelisted_cars": "6"
+        },
+        {
+          "id": "kintetsu_1220_vc22_link_a",
+          "whitelisted_cars": "7"
+        },
+        {
+          "id": "kintetsu_1220_vc22_cab_2",
+          "whitelisted_cars": "8"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1220_vc23_2x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_1220_vc23_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1220_vc23_link_b",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_1220_vc23_link_a",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_1220_vc23_cab_2",
+          "whitelisted_cars": "4"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1220_vc23_2x2x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_1220_vc23_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1220_vc23_link_b",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_1220_vc23_link_a",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_1220_vc23_link_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1220_vc23_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1220_vc23_cab_2",
+          "whitelisted_cars": "6"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_1220_vc23_2x2x2x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_1220_vc23_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_1220_vc23_link_b",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_1220_vc23_link_a",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_1220_vc23_link_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1220_vc23_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1220_vc23_link_b",
+          "whitelisted_cars": "6"
+        },
+        {
+          "id": "kintetsu_1220_vc23_link_a",
+          "whitelisted_cars": "7"
+        },
+        {
+          "id": "kintetsu_1220_vc23_cab_2",
+          "whitelisted_cars": "8"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt21_4x4_coupled",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt21_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt21_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt21_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt21_cab_2_joined_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_6620_mt21_cab_1_joined_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_6620_mt21_trailer",
+          "whitelisted_cars": "6"
+        },
+        {
+          "id": "kintetsu_6620_mt21_trailer_m",
+          "whitelisted_cars": "7"
+        },
+        {
+          "id": "kintetsu_6620_mt21_cab_2",
+          "whitelisted_cars": "8"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt21_4x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt21_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt21_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt21_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt21_cab_2_joined_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1252_ve58_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1252_ve58_cab_2",
+          "whitelisted_cars": "6"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt22_4x4_coupled",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt22_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt22_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt22_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt22_cab_2_joined_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_6620_mt22_cab_1_joined_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_6620_mt22_trailer",
+          "whitelisted_cars": "6"
+        },
+        {
+          "id": "kintetsu_6620_mt22_trailer_m",
+          "whitelisted_cars": "7"
+        },
+        {
+          "id": "kintetsu_6620_mt22_cab_2",
+          "whitelisted_cars": "8"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt22_4x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt22_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt22_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt22_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt22_cab_2_joined_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1252_ve58_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1252_ve58_cab_2",
+          "whitelisted_cars": "6"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt23_4x4_coupled",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt23_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt23_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt23_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt23_cab_2_joined_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_6620_mt23_cab_1_joined_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_6620_mt23_trailer",
+          "whitelisted_cars": "6"
+        },
+        {
+          "id": "kintetsu_6620_mt23_trailer_m",
+          "whitelisted_cars": "7"
+        },
+        {
+          "id": "kintetsu_6620_mt23_cab_2",
+          "whitelisted_cars": "8"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt23_4x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt23_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt23_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt23_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt23_cab_2_joined_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1252_ve58_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1252_ve58_cab_2",
+          "whitelisted_cars": "6"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt24_4x4_coupled",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt24_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt24_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt24_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt24_cab_2_joined_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_6620_mt24_cab_1_joined_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_6620_mt24_trailer",
+          "whitelisted_cars": "6"
+        },
+        {
+          "id": "kintetsu_6620_mt24_trailer_m",
+          "whitelisted_cars": "7"
+        },
+        {
+          "id": "kintetsu_6620_mt24_cab_2",
+          "whitelisted_cars": "8"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt24_4x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt24_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt24_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt24_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt24_cab_2_joined_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1252_ve58_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1252_ve58_cab_2",
+          "whitelisted_cars": "6"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt26_4x4_coupled",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt26_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt26_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt26_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt26_cab_2_joined_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_6620_mt26_cab_1_joined_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_6620_mt26_trailer",
+          "whitelisted_cars": "6"
+        },
+        {
+          "id": "kintetsu_6620_mt26_trailer_m",
+          "whitelisted_cars": "7"
+        },
+        {
+          "id": "kintetsu_6620_mt26_cab_2",
+          "whitelisted_cars": "8"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt26_4x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt26_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt26_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt26_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt26_cab_2_joined_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1252_ve58_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1252_ve58_cab_2",
+          "whitelisted_cars": "6"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt27_4x4_coupled",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt27_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt27_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt27_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt27_cab_2_joined_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_6620_mt27_cab_1_joined_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_6620_mt27_trailer",
+          "whitelisted_cars": "6"
+        },
+        {
+          "id": "kintetsu_6620_mt27_trailer_m",
+          "whitelisted_cars": "7"
+        },
+        {
+          "id": "kintetsu_6620_mt27_cab_2",
+          "whitelisted_cars": "8"
+        }
+      ]
+    },
+    {
+      "prefix": "kintetsu_6620_mt27_4x2_coupled",
+      "items": [
+        {
+          "id": "kintetsu_6620_mt27_cab_1",
+          "whitelisted_cars": "1"
+        },
+        {
+          "id": "kintetsu_6620_mt27_trailer",
+          "whitelisted_cars": "2"
+        },
+        {
+          "id": "kintetsu_6620_mt27_trailer_m",
+          "whitelisted_cars": "3"
+        },
+        {
+          "id": "kintetsu_6620_mt27_cab_2_joined_b",
+          "whitelisted_cars": "4"
+        },
+        {
+          "id": "kintetsu_1252_ve58_link_a",
+          "whitelisted_cars": "5"
+        },
+        {
+          "id": "kintetsu_1252_ve58_cab_2",
+          "whitelisted_cars": "6"
         }
       ]
     }

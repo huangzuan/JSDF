@@ -14,7 +14,7 @@ from generate_5800_sets import mark, save
 
 TARGET = ASSETS / "kintetsu5200"
 PREFIX = "kintetsu_5200"
-SETS = {"VX01": PREFIX, "VX03": PREFIX + "_vx03", "VX04": PREFIX + "_vx04"}
+SETS = {"VX01": PREFIX, "VX03": PREFIX + "_vx03", "VX04": PREFIX + "_vx04", "VX05": PREFIX + "_vx05"}
 # Keep existing selector IDs for saved consists. Both middle cars are motors.
 ROLES = {
     "cab_a": ("cab_a", 5151), "motor": ("motor", 5251),
@@ -214,7 +214,7 @@ def light_passenger_surfaces(model, props):
             props["parts"].append({**part, "names": [inside_name], "renderStage": "INTERIOR"})
 
 
-def mtr_box_atlas(model, source):
+def mtr_box_atlas(model, source, retro=False):
     """Bake authored face UVs into the box UV layout actually read by MTR."""
     size = 2048
     atlas = Image.new("RGBA", (size, 1024))
@@ -230,12 +230,14 @@ def mtr_box_atlas(model, source):
         rects = {"east": (0,d,d,d+h), "north": (d,d,d+w,d+h),
                  "west": (d+w,d,2*d+w,d+h), "south": (2*d+w,d,2*d+2*w,d+h),
                  "up": (d+w,d,d,0), "down": (d+2*w,0,d+w,d)}
-        key = (w, h, d, tuple((name, tuple(face["uv"])) for name, face in sorted(faces.items())))
+        paint = retro and not element["name"].endswith(("_interior", "_glass")) and element["name"].startswith(("shell", "door_plus", "door_minus"))
+        bottom = element["from"][1] if paint else None
+        key = (w, h, d, bottom, tuple((name, tuple(face["uv"])) for name, face in sorted(faces.items())))
         tiles.setdefault(key, (rects, []))[1].append(element)
 
     x = y = 1
     row_height = 0
-    for (w, h, d, face_uvs), (rects, elements) in sorted(
+    for (w, h, d, paint_y, face_uvs), (rects, elements) in sorted(
             tiles.items(), key=lambda item: item[0][1] + item[0][2], reverse=True):
         width, height = 2*(w+d), h+d
         if x+width+1 >= size:
@@ -256,6 +258,14 @@ def mtr_box_atlas(model, source):
             if (v2 < v1) != (e < b):
                 tile = tile.transpose(Image.Transpose.FLIP_TOP_BOTTOM)
             tile = tile.resize((abs(c-a), abs(e-b)), Image.Resampling.NEAREST)
+            if paint_y is not None and name in ("east", "west", "north", "south"):
+                pixels = tile.load()
+                for row in range(h):
+                    color = (245, 233, 167) if paint_y + h - row > 14 else (32, 44, 73)
+                    for col in range(tile.width):
+                        r, g, blue, alpha = pixels[col, row]
+                        if (r > 210 and 0 <= r-blue < 32 and g > 205) or (r > 100 and g < 60 and blue < 75):
+                            pixels[col, row] = (*color, alpha)
             atlas.paste(tile, (x+min(a,c), y+min(b,e)))
         for element in elements:
             element["uv_offset"] = [x,y]
@@ -268,12 +278,7 @@ def mtr_box_atlas(model, source):
     return atlas
 
 
-def make_car(vehicle, role, number, donor_parts, unit):
-    prefix = SETS[unit]
-    model_ref = vehicle["models"][0]
-    model = json.loads(path_for(model_ref["modelResource"]).read_bytes())
-    props = json.loads(path_for(model_ref["modelPropertiesResource"]).read_bytes())
-    texture = Image.open(path_for(model_ref["textureResource"])).convert("RGBA")
+def prepare_car(model, props, texture, role, number, donor_parts, unit):
     is_motor = role in ("motor", "trailer")
     paint_number(model, texture, number)
     kept = []
@@ -646,7 +651,44 @@ def make_car(vehicle, role, number, donor_parts, unit):
     props["parts"] = [p for p in props["parts"] if p["names"]]
     join_side_panels(model)
     light_passenger_surfaces(model, props)
-    texture = mtr_box_atlas(model, texture)
+
+
+def retro_atlas(model, source, number):
+    # Use the finished VX04 geometry, including the separately lit door linings.
+    texture = Image.new("RGBA", (source.width, source.height + 40))
+    texture.paste(source)
+    draw = ImageDraw.Draw(texture)
+    for y, bg, fg in ((1024, "#202c49", "#f5e9a7"), (1044, "#f5e9a7", "#202c49")):
+        draw.rectangle((0, y, 63, y+19), fill=bg)
+        mark(texture, (0, y, 64, 20), str(number), fg)
+    for e in model["elements"]:
+        x, y, z = e["from"]
+        X, Y, Z = e["to"]
+        if e["name"] != "shell":
+            continue
+        if abs(x) > 22 and x == X and (y, Y) == (4, 7):
+            top = 1024
+        elif abs(z) > 158 and z == Z and (y, Y) == (32, 34):
+            top = 1044
+        else:
+            continue
+        for face in e["faces"].values():
+            face["uv"] = [0, top, 64, top+20]
+    return mtr_box_atlas(model, texture, True)
+
+
+def make_car(vehicle, role, number, donor_parts, unit):
+    prefix = SETS[unit]
+    model_ref = vehicle["models"][0]
+    model = json.loads(path_for(model_ref["modelResource"]).read_bytes())
+    props = json.loads(path_for(model_ref["modelPropertiesResource"]).read_bytes())
+    texture = Image.open(path_for(model_ref["textureResource"])).convert("RGBA")
+    is_motor = role in ("motor", "trailer")
+    if unit == "VX05":
+        texture = retro_atlas(model, texture, number)
+    else:
+        prepare_car(model, props, texture, role, number, donor_parts, unit)
+        texture = mtr_box_atlas(model, texture)
     stem = f"{prefix.removeprefix('kintetsu_')}_{role}"
     tex = TARGET / "textures" / f"{stem}.png"
     texture.save(tex)
@@ -662,20 +704,25 @@ def make_car(vehicle, role, number, donor_parts, unit):
     vehicle.update(id=f"{prefix}_{role}", name=f"近鉄5200系 {unit} {'モ' if is_motor else 'ク'}{number} クロス",
                    description=f"近鉄5200系 {unit} 三扉 転換クロスシート", wikipediaArticle="Kintetsu_5200_series",
                    tags=[f"family:{prefix}", "iso_3166:JP", "doors:3", "three_doors", "20m"])
+    if unit == "VX05":
+        vehicle["name"] += " 2250系復刻塗装"
     return vehicle
 
 
-def main():
+def main(unit=None):
+    sets = {unit: SETS[unit]} if unit else SETS
+    prefixes = tuple(sets.values()) if unit else (PREFIX,)
     for directory in ("models", "textures", "properties"):
         (TARGET / directory).mkdir(parents=True, exist_ok=True)
     catalog = json.loads(CATALOG.read_bytes())
     vehicles = {v["id"]: v for v in catalog["vehicles"]}
-    catalog["vehicles"] = [v for v in catalog["vehicles"] if not v["id"].startswith(PREFIX)]
+    catalog["vehicles"] = [v for v in catalog["vehicles"] if not v["id"].startswith(prefixes)]
     donor_parts = toilet_parts()
-    catalog["train_formations"] = [f for f in catalog["train_formations"] if not f["prefix"].startswith(PREFIX)]
-    for unit, prefix in SETS.items():
+    catalog["train_formations"] = [f for f in catalog["train_formations"] if not f["prefix"].startswith(prefixes)]
+    for unit, prefix in sets.items():
         for role, (source, number) in ROLES.items():
-            donor = copy.deepcopy(vehicles[f"kintetsu_5800_{source}_cross"])
+            donor_id = f"{SETS['VX04']}_{role}" if unit == "VX05" else f"kintetsu_5800_{source}_cross"
+            donor = copy.deepcopy(vehicles[donor_id])
             catalog["vehicles"].append(make_car(donor, role, number + int(unit[-1]) - 1, donor_parts, unit))
         catalog["train_formations"].append({
             "prefix": prefix, "items": [{"id": f"{prefix}_{role}", "whitelisted_cars": str(i)}
@@ -684,4 +731,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    main(*sys.argv[1:])

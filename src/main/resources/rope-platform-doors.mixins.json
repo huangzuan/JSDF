@@ -4,6 +4,6 @@
   "package": "dev.ropeplatform.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": ["VehicleMixin", "WorldChunkMixin", "DoorValueAccess"],
-  "client": ["VehiclePosterMixin", "ResourcePackProfileMixin", "RenderVehicleHelperMixin", "LcdPartAccess", "LcdDisplayMixin", "SavedRailScreenAccess", "SidingSelectorMixin"],
+  "client": ["TrainDoorSoundMixin", "VehiclePosterMixin", "ResourcePackProfileMixin", "RenderVehicleHelperMixin", "LcdPartAccess", "LcdDisplayMixin", "SavedRailScreenAccess", "SidingSelectorMixin"],
   "injectors": {"defaultRequire": 1}
 }

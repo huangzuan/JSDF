@@ -227,6 +227,56 @@ public final class Vc60Board {
         return visible.isBlank()?"回送":visible;
     }
 
+    private static final Pattern STATION_NUMBER = Pattern.compile("[A-Za-z](?:[0-9]{2})?");
+
+    private static java.util.List<String> stationNumbers(String value) {
+        int pos = value.indexOf("||");
+        if (pos < 0) return java.util.List.of();
+        String suffix = value.substring(pos + 2).strip();
+        if (!suffix.startsWith("[")) return java.util.List.of();
+        try {
+            var array = com.google.gson.JsonParser.parseString(suffix).getAsJsonArray();
+            var numbers = new java.util.ArrayList<String>(2);
+            for (var entry : array) {
+                if (!entry.isJsonPrimitive()) continue;
+                String code = entry.getAsString().toUpperCase(java.util.Locale.ROOT);
+                if (STATION_NUMBER.matcher(code).matches() && !numbers.contains(code)) numbers.add(code);
+                if (numbers.size() == 2) break;
+            }
+            return numbers;
+        } catch (com.google.gson.JsonParseException | IllegalStateException ex) {
+            return java.util.List.of();
+        }
+    }
+
+    static String ledTerminal(boolean running, String last, String fallback, String routeNumber, String routeName) {
+        String visible = terminal(running, last, fallback);
+        if ("回送".equals(visible)) return visible;
+        String source = last == null || last.isBlank() ? fallback : last;
+        String number = displayNumber(source, routeNumber, routeName);
+        return number.isEmpty() ? visible : visible + "||[\"" + number + "\"]";
+    }
+
+    static String displayNumber(String source, String routeNumber, String routeName) {
+        if (source == null) return "";
+        var numbers = stationNumbers(source);
+        if (numbers.isEmpty()) return "";
+        String prefix = routeNumber == null ? "" : routeNumber.strip().toUpperCase(java.util.Locale.ROOT);
+        boolean letterOnly = prefix.matches("[A-Z]");
+        if (!prefix.matches("[A-Z][0-9]*")) {
+            String name = routeName == null ? "" : routeName.split("\\|", 2)[0];
+            if (name.contains("奈良線") || name.contains("難波線")) prefix = "A";
+            else if (name.contains("京都線") || name.contains("橿原線")) prefix = "B";
+            else prefix = "";
+        }
+        for (String number : numbers) {
+            if (prefix.isEmpty() ? numbers.size() == 1 : number.charAt(0) == prefix.charAt(0)) {
+                return letterOnly ? prefix : number;
+            }
+        }
+        return "";
+    }
+
     public static BufferedImage draw(String route,String destination,boolean side,boolean alternate) {
         return draw(route, destination, side, alternate ? 1 : 0);
     }
@@ -237,6 +287,9 @@ public final class Vc60Board {
         Graphics2D g=grid.createGraphics();
         g.scale(2,2);
         g.setRenderingHint(RenderingHints.KEY_TEXT_ANTIALIASING,RenderingHints.VALUE_TEXT_ANTIALIAS_ON);
+        var numbers = stationNumbers(destination);
+        int hidden = destination.indexOf("||");
+        if (hidden >= 0) destination = destination.substring(0, hidden);
         String[] names=destination.split("\\|",-1);
         boolean latin=page == 1 && names.length>1 && !names[1].isBlank();
         boolean chinese=side && page == 2 && names.length>2 && !names[2].isBlank();
@@ -282,7 +335,19 @@ public final class Vc60Board {
             }
             break;
         }
-        label(g,dest,split,w-split,0xFFF6E6);
+        if (!dest.isEmpty() && !numbers.isEmpty()) {
+            int badge = side ? 19 : 16;
+            g.setColor(new Color(0x174493));
+            for (int i = 0; i < numbers.size(); i++) {
+                int top = numbers.size() == 1 ? 6 : 1 + i * 11;
+                int height = numbers.size() == 1 ? 12 : 10;
+                g.fillRect(w - badge, top, badge - 1, height);
+                fitGlyphs(g, numbers.get(i), w - badge + 1, top + 2, badge - 3, height - 4);
+            }
+            label(g, dest, split, w - split - badge, 0xFFF6E6);
+        } else {
+            label(g,dest,split,w-split,0xFFF6E6);
+        }
         g.dispose();
         BufferedImage out=new BufferedImage(w*6,144,BufferedImage.TYPE_INT_RGB);
         for(int y=0;y<48;y++)for(int x=0;x<w*2;x++){

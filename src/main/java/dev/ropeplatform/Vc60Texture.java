@@ -131,7 +131,10 @@ public final class Vc60Texture {
                 last=stops.get(stops.size()-1).getStationName();
             }
         }
-        dest=Vc60Board.terminal(running && routeId != 0,last,dest);
+        var activeRoute = clientData.routeIdMap.get(routeId);
+        dest = rollsign ? Vc60Board.terminal(running && routeId != 0, last, dest)
+                : Vc60Board.ledTerminal(running && routeId != 0, last, dest,
+                        activeRoute == null ? null : activeRoute.getRouteNumber(), route);
         if (rollsign && vehicle.getIsOnRoute() && last != null
                 && "onemanshuttle".equals(Vc60Board.serviceCode(route)) && line.getPlatforms().size() > 1) {
             var stops = line.getPlatforms();
@@ -160,7 +163,8 @@ public final class Vc60Texture {
                 || "not".equals(service) || "回送".equals(dest)) {
             page = (int)(System.currentTimeMillis() / 5000 % 2);
         } else if ((side || rapidExpress) && dest.indexOf('|') > 0) {
-            String[] names = dest.split("\\|", 4);
+            String[] names = Vc60Board.terminal(true, dest, null).split("\\|", 4);
+            if (names.length == 1) names = new String[]{names[0], ""};
             boolean english = !names[1].isBlank();
             boolean chinese = side && rapidExpress
                     && names.length > 2 && !names[2].isBlank() && !names[0].strip().equals(names[2].strip());

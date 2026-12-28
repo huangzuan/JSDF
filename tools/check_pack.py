@@ -14,6 +14,10 @@ with zipfile.ZipFile(sys.argv[1]) as z, zipfile.ZipFile(sys.argv[2]) as mod:
             clip = line.split("=")[1].strip()[:-4]
             assert events["fleet_" + clip]["sounds"] == ["kintetsu_audio:fleet/" + clip]
             assert z.read(audio + "sounds/fleet/" + clip + ".ogg").startswith(b"OggS")
+    assert "DoorCloseSoundLength = 1.0" in config
+    for clip in ("open_b", "close_b", "open_7000", "close_7000"):
+        assert events["fleet_" + clip]["sounds"] == ["kintetsu_audio:fleet/" + clip]
+        assert z.read(audio + "sounds/fleet/" + clip + ".ogg").startswith(b"OggS")
     assert z.read(audio + "sounds/fleet/train.dat").count(b"#MOTOR_") == 4
     ids=set()
     for car in data['vehicles']:
