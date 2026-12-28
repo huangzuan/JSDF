@@ -158,12 +158,15 @@ def main():
             output['vehicles'][car_id] = dict(prefix=group, type=kind, shape=shape,
                                               label=label, order=order)
 
+    vc_units = ("kintetsu_1220_vc21", "kintetsu_1220_vc22", "kintetsu_1220_vc23")
     for group, unit in units.items():
         combinations = [[unit,unit]]
         if len(unit[0]) == 2:
             combinations += [[unit]*3,[unit]*4]
         else:
             combinations += [[unit,units['kintetsu_1252_ve58']]]
+        if group == vc_units[0] and all(key in units for key in vc_units):
+            combinations.append([units[key] for key in vc_units])
         for sets in combinations:
             sequence = []
             for i,(base,ends) in enumerate(sets):
@@ -174,6 +177,8 @@ def main():
                     cars[-1] = ends[1]
                 sequence.extend(cars)
             layout = '+'.join(str(len(base)) for base,_ in sets)
+            if group == vc_units[0] and len(sets) == 3 and sets[1] != unit:
+                layout = 'VC21+VC22+VC23'
             prefix = group + '_' + layout.replace('+','x') + '_coupled'
             output['train_formations'].append(dict(prefix=prefix,items=[
                 dict(id=id,whitelisted_cars=str(i+1)) for i,id in enumerate(sequence)]))

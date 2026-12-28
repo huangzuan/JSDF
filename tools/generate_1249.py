@@ -23,12 +23,16 @@ def build(series,suffix,red=True):
         rows=d[field]
         rows[:]=[r for r in rows if not r[key].startswith(new)]
         copies=[json.loads(json.dumps(r).replace(old,new)) for r in rows if r[key].startswith(old)]
+        if field == "train_formations":
+            # Grouped catalogs also have family and coupled presets, rebuilt by trainPack.
+            copies = [r for r in copies if r[key] in {new + "_" + role for role in
+                                                     ("cab_1", "cab_2", "link_a", "link_b")}]
         assert len(copies)==4
         rows.extend(copies)
     for v in d['vehicles']:
         if not v['id'].startswith(new):continue
         for k in ['name','description']:
-            v[k]=v[k].replace('1252系',series+'系').replace('VE52',code.upper()).replace('モ1252','モ'+number_a).replace('ク1352','ク'+number_b)
+            v[k]=v[k].replace('1252系',series+'系').replace('VE52',code.upper()).replace('1252',number_a).replace('1352',number_b)
         if code=='vc43':
             v['description']=v['description'].replace('京都・奈良線','名古屋線')+' 名泗コンサルタント'
         v['color']='932036'
@@ -59,6 +63,10 @@ def build(series,suffix,red=True):
             customize(m,v,dst,code)
         es=m['elements']
         assert len({e['uuid'] for e in es})==len(es)
+        if code == "vw45":
+            ids = {e["uuid"] for e in es}
+            for group in m["outliner"]:
+                group["children"] = [uid for uid in group["children"] if uid in ids]
         assert sorted(c for g in m['outliner'] for c in g['children'])==sorted(e['uuid'] for e in es)
         im=Image.open(src/'textures/body.png').convert('RGBA')
         for e in es:
@@ -87,6 +95,9 @@ def build(series,suffix,red=True):
         if series=='1253':paint(m,im,code)
         if series=='1259':paint_floor(m,im,code)
         if vw:paint_floor(m,im,code)
+        if code == "vw45":
+            from generate_1437 import small_partition_windows
+            small_partition_windows(m, im, f)
         name=f.split('.')[0].replace('ve52',code)
         if series=='1259' and code in ('vc67','vc68'):
             from wrap_1259 import paint_wrap

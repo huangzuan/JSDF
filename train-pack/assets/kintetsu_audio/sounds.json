@@ -58,5 +58,25 @@
     "sounds": [
       "kintetsu_audio:fleet/close"
     ]
+  },
+  "fleet_open_b": {
+    "sounds": [
+      "kintetsu_audio:fleet/open_b"
+    ]
+  },
+  "fleet_close_b": {
+    "sounds": [
+      "kintetsu_audio:fleet/close_b"
+    ]
+  },
+  "fleet_open_7000": {
+    "sounds": [
+      "kintetsu_audio:fleet/open_7000"
+    ]
+  },
+  "fleet_close_7000": {
+    "sounds": [
+      "kintetsu_audio:fleet/close_7000"
+    ]
   }
 }

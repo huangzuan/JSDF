@@ -4,7 +4,7 @@ with zipfile.ZipFile(sys.argv[1]) as z, zipfile.ZipFile(sys.argv[2]) as mod:
         'assets/mtr/mtr_custom_resources.json', 'assets/mtr/rope_train_presets.json'
     ) for s in mod.namelist())
     assert not any(s.endswith('.class') or '/._' in s for s in z.namelist())
-    assert json.loads(z.read('pack.mcmeta'))['pack']['pack_format']==22
+    assert json.loads(z.read('pack.mcmeta'))['pack']['pack_format']==15
     data=json.loads(z.read('assets/mtr/mtr_custom_resources.json'))
     audio = "assets/kintetsu_audio/"
     events = json.loads(z.read(audio + "sounds.json"))
@@ -14,6 +14,10 @@ with zipfile.ZipFile(sys.argv[1]) as z, zipfile.ZipFile(sys.argv[2]) as mod:
             clip = line.split("=")[1].strip()[:-4]
             assert events["fleet_" + clip]["sounds"] == ["kintetsu_audio:fleet/" + clip]
             assert z.read(audio + "sounds/fleet/" + clip + ".ogg").startswith(b"OggS")
+    assert "DoorCloseSoundLength = 1.0" in config
+    for clip in ("open_b", "close_b", "open_7000", "close_7000"):
+        assert events["fleet_" + clip]["sounds"] == ["kintetsu_audio:fleet/" + clip]
+        assert z.read(audio + "sounds/fleet/" + clip + ".ogg").startswith(b"OggS")
     assert z.read(audio + "sounds/fleet/train.dat").count(b"#MOTOR_") == 4
     ids=set()
     for car in data['vehicles']:
