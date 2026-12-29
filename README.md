@@ -14,16 +14,10 @@ JSDF 是 Minecraft Transit Railway（MTR）的独立附属模组，主要提供�
 
 ## 下载与安装
 
-当前分支适用于 Minecraft 1.20.4。另一个版本见 [Minecraft 1.20.1 Fabric](https://github.com/huangzuan/JSDF/tree/1.20.1fabric)。
+当前分支适用于 Minecraft 1.20.4。其他版本见 [Minecraft 1.20.1 Fabric](https://github.com/huangzuan/JSDF/tree/1.20.1fabric)。
 
-1. 将 [JSDF Build 162（1.20.4）](https://github.com/huangzuan/JSDF/raw/1.20.4fabric/build/libs/JSDF_0.0.0alpha_Build000162.jar) 放入游戏实例的 `mods` 目录，移出旧版 JSDF。
-2. 将 [近铁列车资源包](https://github.com/huangzuan/JSDF/raw/1.20.4fabric/build/resourcepacks/Kintetsu_Trains_MTR4.zip) 放入 `resourcepacks` 并在游戏中启用。使用 Global Packs 时可放入 `global_packs/required_resources`。
-
-## 本次更新
-
-- 5200 系改用横排座椅，封闭厕所侧窗和贯通门旁的端窗，调整侧窗宽度以避开全开门扇。
-- 新增 1220 系和 6620 系编组，更新 VW45 驾驶室隔墙窗。
-- 更新发车屏的停车站及预约提示，增加普通车及 7000 系的开关门音效。
+1. 从 [`build/libs/`](build/libs/) 复制构建编号最大的 `JSDF_…_Build编号.jar` 到游戏实例的 `mods/`，移出旧版 JSDF。
+2. 近铁列车资源包在 [`train-pack/`](train-pack/)。将整个文件夹复制到游戏实例的 `resourcepacks/`，然后在游戏中启用。也可以直接使用 [打包好的 ZIP](build/resourcepacks/Kintetsu_Trains_MTR4.zip)。使用 Global Packs 时，将其中一种放入 `global_packs/required_resources/`。
 
 ## 主要功能
 
