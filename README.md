@@ -1,35 +1,37 @@
-# JSDF — 日式车站装饰设施
-
-**Japanese Station Decoration Facilities**
+# JSDF — Japanese Station Decoration Facilities
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.20.4-398552) ![Fabric](https://img.shields.io/badge/Fabric-0.20.1-b49a6d) ![MTR](https://img.shields.io/badge/MTR-4.0.5-1464a0) [![MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
-[源码](https://github.com/huangzuan/JSDF) · [Bug 反馈](https://github.com/huangzuan/JSDF/issues) · [MIT 许可证](LICENSE)
+[Source code](https://github.com/huangzuan/JSDF) · [Report a bug](https://github.com/huangzuan/JSDF/issues) · [MIT License](LICENSE)
 
-原项目名称：MTR Rope Platform Doors
+JSDF is an add-on for Minecraft Transit Railway (MTR). It adds Japanese station fixtures, platform gates, a train selector, and passenger information displays. A separate resource pack includes Kintetsu trains.
 
-Minecraft 1.20.4 · Fabric Loader 0.20.1 · MTR 4.0.5 · Fabric API 0.97.3+1.20.4 · Java 17 运行环境
+## Requirements
 
-JSDF 是 Minecraft Transit Railway（MTR）的独立附属模组，主要提供日式车站装饰设施、站台安全门、车辆选择界面及列车显示系统扩展，并配套提供独立的近铁列车资源包。
+Minecraft 1.20.4 · Fabric Loader 0.20.1 · MTR 4.0.5 · Fabric API 0.97.3+1.20.4 · Java 17
 
-## 下载与安装
+## Download and installation
 
-当前分支适用于 Minecraft 1.20.4。其他版本见 [Minecraft 1.20.1 Fabric](https://github.com/huangzuan/JSDF/tree/1.20.1fabric)。
+This branch targets Minecraft 1.20.4. For Minecraft 1.20.1, use the [Fabric 1.20.1 branch](https://github.com/huangzuan/JSDF/tree/1.20.1fabric).
 
-1. 从 [`build/libs/`](build/libs/) 复制构建编号最大的 `JSDF_…_Build编号.jar` 到游戏实例的 `mods/`，移出旧版 JSDF。
-2. 近铁列车资源包在 [`train-pack/`](train-pack/)。将整个文件夹复制到游戏实例的 `resourcepacks/`，然后在游戏中启用。
+1. Open [`build/libs/`](build/libs/) and copy the JSDF JAR with the highest build number into your Minecraft instance's `mods/` folder. Remove any older JSDF JARs from that folder.
+2. Copy the entire [`train-pack/`](train-pack/) folder into your instance's `resourcepacks/` folder. Enable the Kintetsu pack in the game's Resource Packs menu.
 
-## 主要功能
+## Features
 
-- 五道垂直升降绳索式站台门
-- 普通立柱、端柱及连墙型立柱
-- 16 色站台设施及固定挡板
-- 近铁鹤桥站风格大开口站台门
-- 独立车辆选择界面及三维模型预览
-- 列车整组编成预设
-- LCD、LED 方向显示及动态轮播
-- 近铁列车独立资源包
+- Platform gates with five vertically lifting ropes
+- Intermediate, end, and wall-mounted posts
+- Station fixtures and fixed panels in 16 colors
+- Wide platform gates inspired by Kintetsu's Tsuruhashi Station
+- A dedicated train selector with 3D previews
+- Presets for complete train formations
+- LCD and LED destination displays with rotating messages
+- A separate Kintetsu train resource pack
 
-本项目最初以 Rope Platform Doors 为名开发。随着功能扩展，项目正式更名为 Japanese Station Decoration Facilities（JSDF）。为保持已有存档兼容性，原 Mod ID `mtr_rope_platform_doors` 及内部资源命名空间继续保留。
+## Platform gate layout
 
-升降绳索式站台门为直线站台提供五道垂直升降绳索。中间立柱可服务左右两个跨度，端柱最多接一段。每段跨度按两根立柱中心测量。
+Use rope gates along straight platforms. Each intermediate post supports a span on either side. Each end post supports one span. Measure each span from the center of one post to the center of the next.
+
+## Save compatibility
+
+JSDF was originally called MTR Rope Platform Doors. It retains the mod ID and resource namespace `mtr_rope_platform_doors` for compatibility with existing worlds.
