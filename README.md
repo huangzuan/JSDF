@@ -17,7 +17,7 @@ JSDF 是 Minecraft Transit Railway（MTR）的独立附属模组，主要提供�
 当前分支适用于 Minecraft 1.20.1。其他版本见 [Minecraft 1.20.4 Fabric](https://github.com/huangzuan/JSDF/tree/1.20.4fabric)。
 
 1. 从 [`build/libs/`](build/libs/) 复制构建编号最大的 `JSDF_…_Build编号.jar` 到游戏实例的 `mods/`，移出旧版 JSDF。
-2. 近铁列车资源包在 [`train-pack/`](train-pack/)。将整个文件夹复制到游戏实例的 `resourcepacks/`，然后在游戏中启用。也可以直接使用 [打包好的 ZIP](build/resourcepacks/Kintetsu_Trains_MTR4.zip)。使用 Global Packs 时，将其中一种放入 `global_packs/required_resources/`。
+2. 近铁列车资源包在 [`train-pack/`](train-pack/)。将整个文件夹复制到游戏实例的 `resourcepacks/`，然后在游戏中启用。
 
 ## 主要功能
 
