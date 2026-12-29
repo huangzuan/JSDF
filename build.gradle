@@ -149,7 +149,7 @@ def trainPack = tasks.register('trainPack', Zip) {
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
     from(directionOverrides) { include 'assets/**/properties/*.json', 'assets/**/models/*.bbmodel', 'assets/mtr/mtr_custom_resources.json'; exclude '**/._*' }
     from('train-pack') {
-        include 'pack.mcmeta', 'assets/**'
+        include 'pack.mcmeta', 'LICENSE', 'assets/**'
         exclude '**/._*', '**/.DS_Store'
     }
     archiveFileName = 'Kintetsu_Trains_MTR4.zip'
